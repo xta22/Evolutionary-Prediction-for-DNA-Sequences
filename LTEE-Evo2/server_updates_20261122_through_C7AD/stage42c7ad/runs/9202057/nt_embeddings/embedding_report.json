@@ -1,0 +1,27 @@
+{
+  "status": "FROZEN_NUCLEOTIDE_TRANSFORMER_V2_EMBEDDINGS_COMPLETE",
+  "model": "InstaDeepAI/nucleotide-transformer-v2-500m-multi-species",
+  "revision": null,
+  "pooling": "mean of final hidden-layer token vectors, masked at padding positions; follows model-card embedding recipe",
+  "variant_embedding": "alternate-window pooled vector minus reference-window pooled vector",
+  "n_variants": 12060,
+  "n_sequence_windows": 24120,
+  "window_bp": 2048,
+  "embedding_dimension": 1024,
+  "batch_sequences": 8,
+  "device": "NVIDIA A100-SXM4-40GB",
+  "torch_version": "2.7.1+cu128",
+  "input_fasta_sha256": "d785279176df8bd89b1945888afc1281c3239397f12d10bc772b1bc195ecbfda",
+  "input_index_sha256": "5e9b7f5c483c8c2fd4286c99447f6f36a5c9913701072d4aa90599a77097e16a",
+  "outputs": [
+    "variant_embedding_delta.npy",
+    "embedded_variant_index.csv",
+    "embedding_report.json"
+  ],
+  "limitations": [
+    "Frozen 500M parameter model; no fine-tuning.",
+    "Uses REL606 focal-SNP reference/alternate windows; other clone-specific mutations are absent.",
+    "This is a representation comparison on the same SNP forecast task, not a claim that one backbone is generally superior.",
+    "The model card specifies CC-BY-NC-SA 4.0; check institutional/commercial-use requirements before reuse."
+  ]
+}

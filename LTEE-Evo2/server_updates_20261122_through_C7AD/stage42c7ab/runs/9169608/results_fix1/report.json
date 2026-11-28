@@ -1,0 +1,52 @@
+{
+  "status": "EXPLORATORY_VARIABLE_HORIZON_EVO2_HISTORY_COMPARISON",
+  "forecast_unit": "one forecast from a sampled cutoff snapshot to the immediately next observed snapshot; variable actual horizon, not a generation-by-generation rollout",
+  "models": {
+    "persistence": "predict q=p",
+    "history_horizon": "fractional-BCE logistic ridge using cutoff frequency, previous-to-cutoff trend, normalized horizon h, p*h, and trend*h",
+    "evo2_history_horizon": "same features plus frozen alternate-minus-reference Evo2 variant vector, projected to 16 dimensions"
+  },
+  "validation": "nested leave-one-population-out; train/calibration folds from other 11 populations; only held-out population confirmation folds scored",
+  "calibration": "select ridge alpha and persistence blend using population-macro target-clone log loss on calibration folds",
+  "n_populations": 12,
+  "n_forecast_rows": 25355,
+  "n_confirmation_rows": 15251,
+  "n_confirmation_folds": 31,
+  "horizon_counts_all_rows": {
+    "500": 345,
+    "1000": 145,
+    "2000": 490,
+    "3000": 85,
+    "5000": 5648,
+    "10000": 18642
+  },
+  "horizon_counts_confirmation_rows": {
+    "500": 206,
+    "1000": 49,
+    "2000": 453,
+    "10000": 14543
+  },
+  "projection_dim": 16,
+  "projection_seed": 20261118,
+  "sha256": {
+    "forecast_rows": "7a338f2f2c565f9640c83258a1f598dea6930aefa9231cdeead32fbd533a8251",
+    "embedding_index": "5e9b7f5c483c8c2fd4286c99447f6f36a5c9913701072d4aa90599a77097e16a",
+    "embedding_matrix": "1252db695a27c87712810c2d81ede8226ee43f4c0839805fb2abe1f055f9b64e"
+  },
+  "outputs": [
+    "heldout_predictions.csv",
+    "outer_model_selections.csv",
+    "outer_population_metrics.csv",
+    "overall_model_metrics.csv",
+    "paired_population_deltas.csv",
+    "horizon_stratified_metrics.csv"
+  ],
+  "limitations": [
+    "Development evidence: earlier LTEE outcomes have been inspected; not a blind locked test.",
+    "Only 12 population clusters and a limited number of confirmation transitions.",
+    "Forecasts are at observed snapshots with actual horizons; this does not produce a fully continuous trajectory or perform iterative rollout.",
+    "Evo2 features use focal-SNP REL606 reference context, not clone-specific local backgrounds.",
+    "q is based on a small sampled clone set; frequency resolution is coarse.",
+    "Evo2 remains frozen; this tests a light downstream head, not foundation-model fine-tuning."
+  ]
+}

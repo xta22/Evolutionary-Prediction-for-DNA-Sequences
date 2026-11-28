@@ -1,0 +1,44 @@
+{
+  "status": "EXPLORATORY_MATCHED_HISTORY_HORIZON_ABLATION",
+  "question": "Does providing the actual forecast interval improve the history model, on exactly the same variable-horizon rows and nested population-heldout folds?",
+  "features": {
+    "history_no_horizon": [
+      "cutoff_frequency",
+      "trend_per_10k"
+    ],
+    "history_plus_horizon": [
+      "cutoff_frequency",
+      "trend_per_10k",
+      "horizon/10000",
+      "cutoff_frequency*horizon",
+      "trend_per_10k*horizon"
+    ]
+  },
+  "head": "weighted fractional-BCE logistic ridge; alpha and persistence blend selected on calibration population-macro clone log loss",
+  "validation": "same temporal split and nested leave-one-population-out as C7AB; test only held-out population confirmation rows",
+  "n_rows": 25355,
+  "n_confirmation_rows": 15251,
+  "n_confirmation_folds": 31,
+  "n_populations": 12,
+  "horizon_counts_confirmation_rows": {
+    "500": 206,
+    "1000": 49,
+    "2000": 453,
+    "10000": 14543
+  },
+  "input_sha256": "7a338f2f2c565f9640c83258a1f598dea6930aefa9231cdeead32fbd533a8251",
+  "outputs": [
+    "heldout_predictions.csv",
+    "outer_model_selections.csv",
+    "outer_population_metrics.csv",
+    "overall_model_metrics.csv",
+    "paired_population_deltas.csv",
+    "horizon_stratified_metrics.csv"
+  ],
+  "limitations": [
+    "Previously inspected LTEE outcomes mean development evidence, not a blind test.",
+    "Only 12 population clusters.",
+    "Most confirmation rows are 10,000-generation forecasts; shorter-horizon strata cover very few populations.",
+    "This compares snapshot forecasts at observed endpoints; no continuous per-generation rollout."
+  ]
+}

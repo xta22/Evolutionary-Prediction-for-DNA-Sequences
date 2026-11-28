@@ -1,0 +1,35 @@
+{
+  "status": "EXPLORATORY_NESTED_LOPO_PREDICTION_HEAD_BENCHMARK",
+  "validation": "leave one population out; train/calibration on other populations; score held-out confirmation folds",
+  "heads": {
+    "ridge": "current weighted MSE linear head",
+    "logistic": "weighted fractional BCE ridge head",
+    "spline": "additive piecewise-linear hinges for p/trend; Evo2 features linear",
+    "mlp": "one hidden layer, 8 tanh units, fractional BCE, ensemble of 3 fixed seeds"
+  },
+  "feature_sets": "Every candidate head evaluated with p/trend only and p/trend plus C7X 16D Evo2 features.",
+  "calibration": "Select alpha/weight decay and persistence blend on calibration population-macro target-clone log loss only.",
+  "n_populations": 12,
+  "n_confirmation_rows": 14600,
+  "n_confirmation_folds": 24,
+  "n_clone_specific_context_embeddings": 42699,
+  "projection_dim": 16,
+  "projection_seed": 20261118,
+  "limitations": [
+    "Only 12 population clusters; intervals are exploratory.",
+    "Prior confirmation results were inspected, so this is development evidence, not a blind test.",
+    "Fractional BCE treats target frequency q as a fractional Bernoulli outcome; clone sampling counts are not separately modeled.",
+    "The additive spline and MLP are deliberately small to limit overfitting."
+  ],
+  "sha256": {
+    "forecast_rows": "84211c9091c95505808b1a9ec80437e0cdba3bb8a89bc49015b060b2aaf32955",
+    "context_map": "34bf4b2db5305f8957551c4db096e9374bd694d90d52110d07abbf9947b6fd89",
+    "embedding_matrix": "605b9cc1a3c694fd30e589781e69df18a162f74ad850900fecb148eeadfe26b3"
+  },
+  "outputs": [
+    "heldout_predictions.csv",
+    "outer_model_selections.csv",
+    "model_metrics.csv",
+    "paired_deltas.csv"
+  ]
+}

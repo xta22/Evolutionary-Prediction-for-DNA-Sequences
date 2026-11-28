@@ -1,0 +1,46 @@
+{
+  "status": "EXPLORATORY_REL606_ANNOTATION_FEATURE_ABLATION",
+  "validation": "nested leave-one-population-out; train/calibration on other populations; score held-out confirmation rows",
+  "models": [
+    "history_only",
+    "history_plus_evo2",
+    "history_plus_annotation",
+    "history_plus_evo2_annotation"
+  ],
+  "annotation_features": [
+    "is_coding",
+    "is_rna",
+    "is_intergenic_or_noncoding",
+    "is_transition",
+    "is_transversion",
+    "effect_synonymous",
+    "effect_missense",
+    "effect_stop_gained",
+    "effect_stop_lost",
+    "effect_start_lost",
+    "effect_other_coding",
+    "up to 32 gene indicators selected by training occurrence only"
+  ],
+  "primary_selection_metric": "population-macro target-clone log loss",
+  "n_populations": 12,
+  "n_rows": 21258,
+  "n_confirmation_folds": 24,
+  "caveats": [
+    "Exploratory because confirmation results were previously viewed.",
+    "Only 12 population clusters.",
+    "Only low-dimensional consequences and training-selected common gene indicators are added; no population identity is used.",
+    "Evo2 stays frozen; existing embeddings are reused."
+  ],
+  "sha256": {
+    "forecast_rows": "84211c9091c95505808b1a9ec80437e0cdba3bb8a89bc49015b060b2aaf32955",
+    "variant_index": "efd8ffcf2a3021698d742c0a30cc191aa7edf85ddb30ad5c84307a4e2fe6ab8d",
+    "embeddings": "24ff4d9fe03640f2bc5dec3df622211096e2ed7bdb4c73bd65d66250761ad089",
+    "annotations": "5157df9c76844c941d03554d11b43af50954266a63a5d3723feadcf910eb181e"
+  },
+  "outputs": [
+    "outer_population_metrics.csv",
+    "outer_fold_metrics.csv",
+    "outer_model_selections.csv",
+    "paired_deltas.csv"
+  ]
+}

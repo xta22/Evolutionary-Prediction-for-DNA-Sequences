@@ -1,0 +1,68 @@
+{
+  "status": "EXPLORATORY_FIRST_THREE_DIAGNOSTICS",
+  "diagnostics": [
+    "C7X forecast/context/fold/C7Z row alignment",
+    "target frequency denominator and resolution",
+    "held-out incremental Evo2 value by prediction head"
+  ],
+  "alignment": {
+    "n_c7x_forecast_rows": 21258,
+    "n_confirmation_forecast_rows": 14600,
+    "n_c7z_prediction_rows": 14600,
+    "n_confirmation_keys_missing_predictions": 0,
+    "n_extra_c7z_prediction_keys": 0,
+    "n_duplicate_forecast_keys": 0,
+    "n_duplicate_prediction_keys": 0,
+    "n_q_mismatches": 0,
+    "n_cutoff_frequency_mismatches": 0,
+    "n_non_10k_confirmation_horizons": 0,
+    "n_duplicate_context_keys": 0,
+    "n_confirmation_keys_missing_context": 0,
+    "n_confirmation_keys_missing_fold": 0,
+    "n_confirmation_fold_split_mismatches": 0,
+    "n_forecast_rows_with_missing_or_bad_q_reconstruction": 0,
+    "n_confirmation_folds": 24,
+    "n_confirmation_populations": 12,
+    "expected_all_zero_for_clean_match": true
+  },
+  "target_frequency_resolution": {
+    "fold_count_distribution_by_n_target_clones": {
+      "2": 57,
+      "3": 2,
+      "4": 1,
+      "5": 1
+    },
+    "rows_by_n_target_clones": {
+      "2": 21195,
+      "3": 22,
+      "4": 18,
+      "5": 23
+    },
+    "interpretation": "q is observed alternate-allele fraction k/n. The 1/n step describes finite sampled-clone resolution; the binomial SE is only a reference calculation and assumes independent sampling."
+  },
+  "incremental_evo2": {
+    "definition": "C7Z held-out prediction metric for Evo2+history head minus its matched history-only head; negative favors Evo2. Fold means are averaged within population; bootstrap resamples populations.",
+    "paired_comparisons": 12,
+    "n_population_clusters": 12
+  },
+  "inputs_sha256": {
+    "forecast_rows": "84211c9091c95505808b1a9ec80437e0cdba3bb8a89bc49015b060b2aaf32955",
+    "context_map": "34bf4b2db5305f8957551c4db096e9374bd694d90d52110d07abbf9947b6fd89",
+    "folds": "4a965214f9f4978770ef7f22744dfabad3e45d33b98576e12ae6666ad1960be6",
+    "c7z_heldout_predictions": "180eb30f6364a47b96cce51d0f2403d4cad9ffe75d0e34f731133d3c57b4c47f"
+  },
+  "outputs": [
+    "target_frequency_resolution_by_row.csv",
+    "target_frequency_resolution_by_fold.csv",
+    "target_frequency_resolution_summary.csv",
+    "q_not_reconstructible_from_clone_counts.csv",
+    "c7z_population_macro_metrics.csv",
+    "evo2_incremental_paired_deltas.csv"
+  ],
+  "limitations": [
+    "Exploratory development evidence; C7Z confirmation results were already inspected.",
+    "Only 12 population clusters; confidence intervals are descriptive.",
+    "Clone-count denominator does not prove clones are independent random draws.",
+    "This audits stored predictions and does not refit heads or run Evo2."
+  ]
+}

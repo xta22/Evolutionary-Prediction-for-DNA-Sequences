@@ -1,0 +1,5 @@
+Raw embedding matrices omitted from GitHub because each exceeds 100 MB.
+197591168 bytes  /N/u/xta1/BigRed200/stage42c7ab/runs/9169608/evo2_embeddings/variant_embedding_delta.npy
+699580544 bytes  /N/u/xta1/BigRed200/stage42c7m/runs/stage42c7x_9144721/evo2_embeddings/variant_embedding_delta.npy
+1252db695a27c87712810c2d81ede8226ee43f4c0839805fb2abe1f055f9b64e  /N/u/xta1/BigRed200/stage42c7ab/runs/9169608/evo2_embeddings/variant_embedding_delta.npy
+605b9cc1a3c694fd30e589781e69df18a162f74ad850900fecb148eeadfe26b3  /N/u/xta1/BigRed200/stage42c7m/runs/stage42c7x_9144721/evo2_embeddings/variant_embedding_delta.npy

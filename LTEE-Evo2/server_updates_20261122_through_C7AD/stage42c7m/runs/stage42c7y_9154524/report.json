@@ -1,0 +1,97 @@
+{
+  "status": "EXPLORATORY_C7M_C7X_EMBEDDING_AND_PREDICTION_DIAGNOSTIC",
+  "design": "Same row keys, 16D random projection/seed, nested population LOPO, ridge and calibration grids; no Evo2 inference.",
+  "n_rows": 21258,
+  "n_confirmation_rows": 14600,
+  "n_population_clusters": 12,
+  "projection_dim": 16,
+  "projection_seed": 20261118,
+  "embedding_change_definition": "Compare shared 16D random-projected C7M focal-reference embedding with C7X mean clone-background embedding for each fold-variant row.",
+  "prediction_change_definition": "Re-fit and calibrate C7M and C7X models separately inside each outer LOPO round; compare their held-out predictions and compare each with history-only.",
+  "summary": {
+    "cosine_similarity": {
+      "population_macro_mean": 0.9832678963732544,
+      "population_cluster_bootstrap_95pct_ci": [
+        0.9701782020956881,
+        0.9944843532989189
+      ]
+    },
+    "projected_l2_shift": {
+      "population_macro_mean": 0.5584092726011852,
+      "population_cluster_bootstrap_95pct_ci": [
+        0.25036036350066787,
+        0.9241595657773309
+      ]
+    },
+    "relative_l2_shift": {
+      "population_macro_mean": 0.056096073404099965,
+      "population_cluster_bootstrap_95pct_ci": [
+        0.023195164516951333,
+        0.09365083845466073
+      ]
+    },
+    "abs_c7x_minus_c7m": {
+      "population_macro_mean": 0.0012272373624794824,
+      "population_cluster_bootstrap_95pct_ci": [
+        0.0005672198862146546,
+        0.0020032681382606546
+      ]
+    },
+    "abs_c7m_minus_history": {
+      "population_macro_mean": 0.14199160762343663,
+      "population_cluster_bootstrap_95pct_ci": [
+        0.11836364011765461,
+        0.16202781706202787
+      ]
+    },
+    "abs_c7x_minus_history": {
+      "population_macro_mean": 0.14192087645692328,
+      "population_cluster_bootstrap_95pct_ci": [
+        0.11836828921743021,
+        0.1620937210557431
+      ]
+    },
+    "c7x_minus_c7m": {
+      "population_macro_mean": -4.079612539227654e-05,
+      "population_cluster_bootstrap_95pct_ci": [
+        -0.0001696523444388662,
+        0.00010281500490248509
+      ]
+    },
+    "c7m_minus_history": {
+      "population_macro_mean": 0.0029340369583859033,
+      "population_cluster_bootstrap_95pct_ci": [
+        -0.04173300189715899,
+        0.053247740449647744
+      ]
+    },
+    "c7x_minus_history": {
+      "population_macro_mean": 0.0028932408329936285,
+      "population_cluster_bootstrap_95pct_ci": [
+        -0.0415740955891519,
+        0.05423509605836273
+      ]
+    }
+  },
+  "limitations": [
+    "Only 12 population clusters; bootstrap intervals are exploratory.",
+    "C7X local contexts contain SNPs only within 2,048 bp; no indels/structural variants.",
+    "This replays the selected ridge/blend pipeline and does not isolate the causal contribution of Evo2 from p/trend within its model head.",
+    "Previously inspected outcomes mean this is development diagnosis, not a blind test."
+  ],
+  "sha256": {
+    "c7m_forecast_rows": "84211c9091c95505808b1a9ec80437e0cdba3bb8a89bc49015b060b2aaf32955",
+    "c7x_forecast_rows": "84211c9091c95505808b1a9ec80437e0cdba3bb8a89bc49015b060b2aaf32955",
+    "c7m_embeddings": "24ff4d9fe03640f2bc5dec3df622211096e2ed7bdb4c73bd65d66250761ad089",
+    "c7x_embeddings": "605b9cc1a3c694fd30e589781e69df18a162f74ad850900fecb148eeadfe26b3",
+    "c7x_context_map": "34bf4b2db5305f8957551c4db096e9374bd694d90d52110d07abbf9947b6fd89"
+  },
+  "outputs": [
+    "embedding_shift_by_population.csv",
+    "prediction_change_by_population.csv",
+    "heldout_predictions.csv",
+    "outer_model_selections_replayed.csv",
+    "model_metrics_replayed.csv",
+    "paired_metric_deltas_replayed.csv"
+  ]
+}

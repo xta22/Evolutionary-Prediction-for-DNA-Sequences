@@ -1,0 +1,24 @@
+{
+  "status": "FROZEN_EVO2_CUTOFF_CLONE_CONTEXT_EMBEDDINGS_COMPLETE",
+  "model": "evo2_7b",
+  "layer": "blocks.28.mlp.l3",
+  "pooling": "mean over layer token axis",
+  "embedding": "alternate-window pooled embedding minus reference-window pooled embedding, per cutoff-clone context",
+  "n_clone_specific_contexts": 42699,
+  "embedding_dimension": 4096,
+  "device": "NVIDIA A100-SXM4-40GB",
+  "torch_version": "2.7.1+cu128",
+  "cuda_version": "12.8",
+  "input_fasta_sha256": "e9724c6dd47702f25d293ae4091535658501ec9567e26c58a66a025f24113bd2",
+  "input_index_sha256": "f16d5d6da206ec54e65e1a9f218d4c761f2986ddf970eedbee065283ba8c5872",
+  "outputs": [
+    "variant_embedding_delta.npy",
+    "embedded_variant_index.csv",
+    "embedding_report.json"
+  ],
+  "limitations": [
+    "Each context contains the cutoff clone SNP background with the focal SNP toggled; indels and structural variants are omitted.",
+    "This is a frozen representation; Evo2 weights are not fine-tuned.",
+    "A mean-pooled local-window difference is an exploratory variant-context feature, not a causal effect estimate."
+  ]
+}

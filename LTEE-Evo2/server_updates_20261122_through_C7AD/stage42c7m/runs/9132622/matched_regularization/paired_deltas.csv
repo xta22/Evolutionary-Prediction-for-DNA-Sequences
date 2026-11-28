@@ -1,0 +1,22 @@
+comparison,metric,mean_paired_population_delta,population_cluster_bootstrap_95pct_ci,n_heldout_population_clusters,negative_favors_left
+joint_ridge_minus_history_ols,frequency_mae,0.05987616212010838,"[0.014864024863189553, 0.0961271379714881]",12,True
+joint_ridge_minus_history_ridge,frequency_mae,0.028146265168873096,"[0.0035381116413817346, 0.05490717804957259]",12,True
+joint_ridge_minus_history_ridge_joint_alpha,frequency_mae,-0.006346244066972033,"[-0.013865645098073103, 0.00034749570364804176]",12,True
+history_ridge_minus_history_ols,frequency_mae,0.031729896951235285,"[-0.008685039745882635, 0.06972410273529386]",12,True
+history_ridge_joint_alpha_minus_history_ridge,frequency_mae,0.034492509235845126,"[0.010438483886845151, 0.0616071314523444]",12,True
+joint_ridge_minus_persistence,frequency_mae,0.07200124066620912,"[0.05187365073590564, 0.09151139991889262]",12,True
+history_ols_minus_persistence,frequency_mae,0.01212507854610076,"[-0.011329856622451133, 0.04271466763517695]",12,True
+joint_ridge_minus_history_ols,target_clone_brier,0.009154498847944158,"[-0.0018030194420668264, 0.02011131939428992]",12,True
+joint_ridge_minus_history_ridge,target_clone_brier,0.0049172629624192965,"[-0.002486758317193792, 0.013811051798893232]",12,True
+joint_ridge_minus_history_ridge_joint_alpha,target_clone_brier,-0.0008829421700297957,"[-0.0030602351811667475, 0.0010241985320442494]",12,True
+history_ridge_minus_history_ols,target_clone_brier,0.004237235885524861,"[-0.0040249462588416, 0.013062130087700047]",12,True
+history_ridge_joint_alpha_minus_history_ridge,target_clone_brier,0.005800205132449093,"[-0.0014908907272539627, 0.014816152485133155]",12,True
+joint_ridge_minus_persistence,target_clone_brier,0.009269038195823788,"[0.001937684602347272, 0.017146072558308516]",12,True
+history_ols_minus_persistence,target_clone_brier,0.00011453934787962877,"[-0.010853742376305875, 0.0121865487556187]",12,True
+joint_ridge_minus_history_ols,target_clone_log_loss,0.030512869833829667,"[-0.056408644088217365, 0.09502645453759324]",12,True
+joint_ridge_minus_history_ridge,target_clone_log_loss,-0.0022236398948471104,"[-0.07423068876834062, 0.051676790163773946]",12,True
+joint_ridge_minus_history_ridge_joint_alpha,target_clone_log_loss,-0.005317793981442001,"[-0.0147445237772234, 0.003266929230569022]",12,True
+history_ridge_minus_history_ols,target_clone_log_loss,0.032736509728676776,"[-0.002635277554057354, 0.07136668617162208]",12,True
+history_ridge_joint_alpha_minus_history_ridge,target_clone_log_loss,0.0030941540865948905,"[-0.0694841375313688, 0.058265755500045396]",12,True
+joint_ridge_minus_persistence,target_clone_log_loss,-0.045751917155381815,"[-0.2481913384966508, 0.07355693636096632]",12,True
+history_ols_minus_persistence,target_clone_log_loss,-0.07626478698921148,"[-0.27074562647505934, 0.06900605691076221]",12,True
