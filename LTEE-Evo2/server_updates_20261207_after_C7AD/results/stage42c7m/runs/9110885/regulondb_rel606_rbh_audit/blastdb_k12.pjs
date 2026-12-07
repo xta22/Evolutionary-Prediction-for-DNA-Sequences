@@ -1,0 +1,24 @@
+{
+  "version": "1.2",
+  "dbname": "blastdb_k12",
+  "dbtype": "Protein",
+  "db-version": 5,
+  "description": "/N/u/xta1/BigRed200/stage42c7m/runs/9110885/regulondb_rel606_rbh_audit/K12_MG1655_protein.faa",
+  "number-of-letters": 1330036,
+  "number-of-sequences": 4300,
+  "last-updated": "2026-12-04T15:40:00",
+  "number-of-volumes": 1,
+  "bytes-total": 2407577,
+  "bytes-to-cache": 1368913,
+  "files": [
+    "blastdb_k12.pdb",
+    "blastdb_k12.phr",
+    "blastdb_k12.pin",
+    "blastdb_k12.pog",
+    "blastdb_k12.pos",
+    "blastdb_k12.pot",
+    "blastdb_k12.psq",
+    "blastdb_k12.ptf",
+    "blastdb_k12.pto"
+  ]
+}

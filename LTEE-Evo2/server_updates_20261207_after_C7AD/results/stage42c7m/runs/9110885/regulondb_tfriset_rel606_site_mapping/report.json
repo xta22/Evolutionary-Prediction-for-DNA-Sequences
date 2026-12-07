@@ -1,0 +1,51 @@
+{
+  "status": "REGULONDB_TFRISET_REL606_SITE_MAPPING_AND_VARIANT_OVERLAP_COMPLETE",
+  "method": "BLASTN-short of RegulonDB tfrsSeq (flanks included) against REL606; uppercase bases in tfrsSeq define the TF-binding core.",
+  "mapping_thresholds": {
+    "minimum_identity_percent": 85.0,
+    "minimum_query_coverage": 0.9,
+    "minimum_unique_top_bitscore_gap": 2.0,
+    "blast_evalue": 1.0,
+    "maximum_hsps_per_query": 20
+  },
+  "inputs": {
+    "tfriset": "/geode3/home/u110/xta1/BigRed200/stage42c7m/regulondb_input/TF-RISet.tsv",
+    "rel606_genbank": "/geode3/home/u110/xta1/BigRed200/stage42c7m/REL606.gbk",
+    "variants": "/geode3/home/u110/xta1/BigRed200/stage42c7ab/runs/9169608/evo2_embeddings/embedded_variant_index.csv"
+  },
+  "rel606_length": 4629812,
+  "tfriset_rows_with_sequence": 4733,
+  "site_mapping_status_counts": {
+    "unique_high_quality": 4329,
+    "unmapped_or_low_quality": 380,
+    "ambiguous_multiple_placements": 23,
+    "ambiguous_hit_cap_reached": 1
+  },
+  "confidence_level_counts": {
+    "W": 977,
+    "S": 2720,
+    "C": 1034,
+    "?": 2
+  },
+  "unique_high_quality_mapped_sites": 4329,
+  "unique_variants_checked": 12060,
+  "variants_overlapping_mapped_sites": 180,
+  "overlap_by_confidence": {
+    "C": 90,
+    "S": 148,
+    "W": 60
+  },
+  "interpretation": "overlaps_mapped_tfriset_site=0 means no overlap with the uniquely mapped sites in this RegulonDB file; it does not prove absence of regulatory effect. Confidence_level describes the database edge, not the effect of the particular SNP.",
+  "limitations": [
+    "BLASTN sequence placement is a candidate coordinate transfer; ambiguous and low-quality sites are excluded from SNP-overlap positives.",
+    "RegulonDB confidence is edge-level evidence, not variant-specific functional validation.",
+    "No TF motif-affinity delta was calculated for ref versus alt alleles.",
+    "SNP coordinates are mapped once per unique variant; clone-specific frequency histories are not processed here."
+  ],
+  "outputs": [
+    "tfriset_site_coordinate_mapping.csv",
+    "variant_regulatory_site_hits.csv",
+    "variant_regulatory_site_summary.csv",
+    "report.json"
+  ]
+}

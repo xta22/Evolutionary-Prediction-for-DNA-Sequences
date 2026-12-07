@@ -1,0 +1,66 @@
+{
+  "status": "REL606_REGULONDB_EXACT_SYMBOL_COVERAGE_AUDIT",
+  "mapping_method": "Exact case-insensitive gene-symbol match between RegulonDB gene names and gene_ids present in the REL606 variant annotation table.",
+  "interpretation_limit": "This measures overlap with genes represented among LTEE variants; it is not whole-genome orthology mapping. Unmatched nodes may have REL606 orthologs with different symbols or may simply have no observed variant in this bundle.",
+  "coordinate_limit": "TF-RISet binding-site coordinates are from the K-12 reference and were not overlapped with REL606 coordinates; coordinate lift-over is required.",
+  "inputs": {
+    "regulator_gene": "/N/u/xta1/BigRed200/stage42c7m/regulondb_input/NetworkRegulatorGene.tsv",
+    "tf_riset": "/N/u/xta1/BigRed200/stage42c7m/regulondb_input/TF-RISet.tsv",
+    "rel606_annotations": "/N/u/xta1/BigRed200/stage42c7m/runs/9110885/ltee_complex_annotations_eggnog/variant_index_complex_annotations.csv",
+    "forecast_rows": "/N/u/xta1/BigRed200/stage42c7m/runs/9110885/input_bundle/forecast_rows.csv"
+  },
+  "rel606_variant_annotation_rows": 11515,
+  "rel606_gene_symbols_with_variant_annotations": 3390,
+  "network_regulator_gene": {
+    "data_rows": 308,
+    "unique_regulator_gene_symbols": 0,
+    "unique_target_gene_symbols": 308,
+    "regulator_endpoint_rows_with_symbol_seen_among_ltee_variant_genes": 0,
+    "target_endpoint_rows_with_symbol_seen_among_ltee_variant_genes": 162,
+    "edges_with_both_endpoint_symbols_seen_among_ltee_variant_genes": 0,
+    "edges_with_regulator_gene_symbol_not_seen_among_ltee_variant_genes": 308,
+    "edges_with_target_gene_symbol_not_seen_among_ltee_variant_genes": 146,
+    "unique_variants_in_regulator_genes": 0,
+    "unique_variants_in_target_genes": 423,
+    "confidence_distribution": {
+      "W": 306,
+      "?": 2
+    },
+    "effect_distribution": {
+      "-": 112,
+      "+": 194,
+      "-+": 2
+    }
+  },
+  "forecast_row_coverage": {
+    "forecast_rows": 21258,
+    "rows_by_role": {
+      "no_network_gene_hit": 20465,
+      "at_least_one_network_gene_hit": 793,
+      "target_gene_hit": 793
+    },
+    "unique_variants_by_role": {
+      "at_least_one_network_gene_hit": 423,
+      "target_gene_hit": 423
+    }
+  },
+  "tf_riset": {
+    "data_rows": 5785,
+    "rows_by_type": {
+      "TF-promoter": 3975,
+      "TF-TU": 326,
+      "TF-gene": 1484
+    },
+    "rows_with_first_gene_exactly_matching_rel606_variant_annotation_by_type": {
+      "TF-promoter": 2714,
+      "TF-gene": 915,
+      "TF-TU": 188
+    },
+    "rows_with_k12_site_coordinates_not_lifted_to_rel606": 4754
+  },
+  "outputs": [
+    "regulator_gene_edge_mapping.csv",
+    "variant_gene_network_hits.csv",
+    "report.json"
+  ]
+}

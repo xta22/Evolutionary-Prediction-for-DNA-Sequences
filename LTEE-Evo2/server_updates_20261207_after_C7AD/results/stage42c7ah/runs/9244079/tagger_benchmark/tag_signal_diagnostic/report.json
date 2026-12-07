@@ -1,0 +1,46 @@
+{
+  "status": "C7AH_TAG_SIGNAL_AND_CALIBRATION_DIAGNOSTIC",
+  "purpose": "Check tag category support, descriptive frequency shifts, and calibration-selected persistence blends.",
+  "inputs": {
+    "public_simulator_dir": "/N/u/xta1/BigRed200/stage42c7ah/expanded_30seed/public",
+    "benchmark_dir": "/N/u/xta1/BigRed200/stage42c7ah/runs/9244079/tagger_benchmark"
+  },
+  "seed_split_counts": {
+    "train": 18,
+    "calibration": 6,
+    "test": 6
+  },
+  "scenarios": [
+    "neutral",
+    "context_mutation",
+    "tag_selection",
+    "epistasis"
+  ],
+  "forecast_rows_by_scenario_split": {
+    "context_mutation__calibration": 2715,
+    "context_mutation__test": 2425,
+    "context_mutation__train": 8434,
+    "epistasis__calibration": 2597,
+    "epistasis__test": 2799,
+    "epistasis__train": 8472,
+    "neutral__calibration": 2939,
+    "neutral__test": 2971,
+    "neutral__train": 8930,
+    "tag_selection__calibration": 2807,
+    "tag_selection__test": 2587,
+    "tag_selection__train": 8509
+  },
+  "trajectory_summary": "Per-tag metrics are shown both row-weighted and macro-averaged over seed-population runs; cutoff-frequency strata help separate tag composition from starting-frequency differences.",
+  "calibration_blend_definition": "selected_persistence_blend=1 means persistence only; 0 means GRU only.",
+  "stale_one_test_seed_note_in_benchmark_report": true,
+  "limitations": [
+    "Frequency-change summaries are descriptive and include sampled outcomes; they are not causal fitness estimates.",
+    "Rows within a seed-population trajectory are correlated; do not treat candidate rows as independent replicates.",
+    "Only public forecast rows are read; truth_RESTRICTED is never opened.",
+    "No model is refit and no calibration choices are changed."
+  ],
+  "outputs": [
+    "tag_category_trajectories.csv",
+    "calibration_blends.csv"
+  ]
+}

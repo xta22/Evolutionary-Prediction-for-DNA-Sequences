@@ -1,0 +1,19 @@
+{
+  "status": "EXPLORATORY_NETWORK_COVERED_SUBSET_EVALUATION",
+  "selected_test_split": "CONFIRMATION_CANDIDATE",
+  "definition_of_subset": "Held-out forecast rows with at least one linked regulator-variant frequency record at the same population and cutoff.",
+  "n_test_rows_total": 14600,
+  "n_test_rows_covered": 1156,
+  "n_populations_with_covered_rows": 10,
+  "alpha_fixed": 0.1,
+  "outputs": [
+    "coverage_counts_by_population.csv",
+    "population_metrics_by_scope.csv",
+    "paired_deltas_by_scope.csv"
+  ],
+  "limitations": [
+    "The subset is descriptive and may represent a small, non-random subset of forecasts.",
+    "Regulator variants and edges are transferred from K-12/REL606 annotations; predictive signal is not causality.",
+    "Fixed alpha is retained from the previous screen; this does not retune on the subset."
+  ]
+}

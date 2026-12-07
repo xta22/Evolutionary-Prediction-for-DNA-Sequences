@@ -1,0 +1,58 @@
+{
+  "neutral": {
+    "<UNK>": 0,
+    "cell_structure": 1,
+    "intergenic": 2,
+    "metabolism": 3,
+    "other_coding": 4,
+    "regulation": 5,
+    "replication": 6,
+    "rrna": 7,
+    "stress_response": 8,
+    "translation": 9,
+    "transport": 10,
+    "trna": 11
+  },
+  "context_mutation": {
+    "<UNK>": 0,
+    "cell_structure": 1,
+    "intergenic": 2,
+    "metabolism": 3,
+    "other_coding": 4,
+    "regulation": 5,
+    "replication": 6,
+    "rrna": 7,
+    "stress_response": 8,
+    "translation": 9,
+    "transport": 10,
+    "trna": 11
+  },
+  "tag_selection": {
+    "<UNK>": 0,
+    "cell_structure": 1,
+    "intergenic": 2,
+    "metabolism": 3,
+    "other_coding": 4,
+    "regulation": 5,
+    "replication": 6,
+    "rrna": 7,
+    "stress_response": 8,
+    "translation": 9,
+    "transport": 10,
+    "trna": 11
+  },
+  "epistasis": {
+    "<UNK>": 0,
+    "cell_structure": 1,
+    "intergenic": 2,
+    "metabolism": 3,
+    "other_coding": 4,
+    "regulation": 5,
+    "replication": 6,
+    "rrna": 7,
+    "stress_response": 8,
+    "translation": 9,
+    "transport": 10,
+    "trna": 11
+  }
+}

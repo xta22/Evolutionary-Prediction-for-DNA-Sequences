@@ -1,0 +1,104 @@
+{
+  "status": "EXPLORATORY_C7AH_FUNCTIONAL_TAG_INPUT_ABLATION",
+  "tag_use": "Functional tags enter as learned categorical embeddings attached to each variant token; there is no auxiliary tag-prediction objective.",
+  "conditions": [
+    "none",
+    "functional_tag",
+    "functional_tag_shuffled"
+  ],
+  "architectures": [
+    "per_variant_gru",
+    "cross_variant_attention_gru"
+  ],
+  "validation": "Same seed-grouped split and calibration-blend procedure as the untagged benchmark.",
+  "train_seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017
+  ],
+  "calibration_seeds": [
+    1018,
+    1019,
+    1020,
+    1021,
+    1022,
+    1023
+  ],
+  "test_seeds": [
+    1024,
+    1025,
+    1026,
+    1027,
+    1028,
+    1029
+  ],
+  "scenarios": [
+    "neutral",
+    "context_mutation",
+    "tag_selection",
+    "epistasis"
+  ],
+  "device": "cuda",
+  "data_counts": {
+    "neutral": {
+      "train_folds": 967,
+      "calibration_folds": 323,
+      "test_folds": 336,
+      "train_candidate_rows": 8930,
+      "calibration_candidate_rows": 2939,
+      "test_candidate_rows": 2971
+    },
+    "context_mutation": {
+      "train_folds": 987,
+      "calibration_folds": 321,
+      "test_folds": 319,
+      "train_candidate_rows": 8434,
+      "calibration_candidate_rows": 2715,
+      "test_candidate_rows": 2425
+    },
+    "tag_selection": {
+      "train_folds": 974,
+      "calibration_folds": 326,
+      "test_folds": 323,
+      "train_candidate_rows": 8509,
+      "calibration_candidate_rows": 2807,
+      "test_candidate_rows": 2587
+    },
+    "epistasis": {
+      "train_folds": 968,
+      "calibration_folds": 329,
+      "test_folds": 329,
+      "train_candidate_rows": 8472,
+      "calibration_candidate_rows": 2597,
+      "test_candidate_rows": 2799
+    }
+  },
+  "limitations": [
+    "The pilot has one independent test seed, so this checks the tag-input pipeline rather than establishing generalization.",
+    "The shuffled-tag arm is a negative control; true tags should beat both no-tag and shuffled-tag arms mainly in tag_selection.",
+    "Fitness truth remains in the restricted simulator output and is not read."
+  ],
+  "outputs": [
+    "heldout_fold_metrics.csv",
+    "model_selections.csv",
+    "summary_by_scenario.csv",
+    "paired_tag_deltas_by_scenario.csv",
+    "tag_vocabularies.json",
+    "model checkpoints"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "status": "EXPLORATORY_LTEE_CLONE_DEPENDENCY_LOPO",
+  "question": "Do cutoff-clone SNP co-occurrence features improve held-out population frequency forecasts, with and without Evo2?",
+  "dependency_definition": "For focal SNP i, a fixed random projection of pairwise clone co-carriage g_i*g_j across other cutoff-observed SNPs; focal self-term excluded.",
+  "shuffled_control": "One fixed control independently permutes each SNP's carrier labels among cutoff clones within each population/fold, preserving its marginal clone count while disrupting pairwise co-occurrence.",
+  "models": [
+    "history_only",
+    "history_plus_dependency",
+    "history_plus_evo2",
+    "history_plus_evo2_dependency",
+    "history_plus_shuffled_dependency",
+    "history_plus_evo2_shuffled_dependency"
+  ],
+  "head": "Weighted ridge regression on fractional target frequency; alpha and persistence blend selected by calibration population-macro clone log loss.",
+  "validation": "Nested leave-one-population-out; train and calibrate on other populations; score held-out confirmation rows only.",
+  "n_rows": 21258,
+  "n_confirmation_folds": 24,
+  "n_populations": 12,
+  "n_unique_variants": 11515,
+  "projection_dim": 16,
+  "seed": 20261128,
+  "limitations": [
+    "Co-carriage is an observed clone-level association, not proof of biological epistasis or causal interaction.",
+    "Many timepoints contain only two sampled clones, so pairwise carrier patterns have coarse resolution.",
+    "Only SNPs are included; indels and structural variants are omitted.",
+    "The shuffled control uses one fixed permutation realization; it is a diagnostic control, not a permutation p-value.",
+    "Prior confirmation results have been inspected; this is development evidence, not a blind test.",
+    "Only 12 population clusters are available for uncertainty estimation.",
+    "Evo2 embeddings are frozen and reused; no Evo2 inference or fine-tuning occurs."
+  ],
+  "sha256": {
+    "forecast_rows": "84211c9091c95505808b1a9ec80437e0cdba3bb8a89bc49015b060b2aaf32955",
+    "context_map": "34bf4b2db5305f8957551c4db096e9374bd694d90d52110d07abbf9947b6fd89",
+    "variant_index": "f16d5d6da206ec54e65e1a9f218d4c761f2986ddf970eedbee065283ba8c5872",
+    "genotypes": "72e4a272407bd830fad3601fde6e4ae935384ae50eba5eeb6e18bfdc33b6ef23",
+    "embedding_index": "f16d5d6da206ec54e65e1a9f218d4c761f2986ddf970eedbee065283ba8c5872",
+    "embeddings": "605b9cc1a3c694fd30e589781e69df18a162f74ad850900fecb148eeadfe26b3"
+  },
+  "outputs": [
+    "heldout_predictions.csv",
+    "outer_model_selections.csv",
+    "paired_population_deltas.csv",
+    "overall_model_metrics.csv"
+  ]
+}

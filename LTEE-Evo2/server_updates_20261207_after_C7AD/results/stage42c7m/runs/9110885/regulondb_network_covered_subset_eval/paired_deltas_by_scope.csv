@@ -1,0 +1,13 @@
+scope,comparison,metric,mean_paired_population_delta,population_cluster_bootstrap_95pct_ci,n_population_clusters,negative_favors_left_model
+all_confirmation_rows,history_plus_network_minus_history_only,frequency_mae,0.00026691869664301204,"[-3.448040829998372e-05, 0.000621261319419453]",12,True
+all_confirmation_rows,history_plus_network_minus_history_only,target_clone_brier,0.00017405044912621043,"[-3.115076682888521e-05, 0.0003892198343552984]",12,True
+all_confirmation_rows,history_plus_network_minus_history_only,target_clone_log_loss,0.00037178065003439414,"[-0.00012915286391871833, 0.0008637621076903407]",12,True
+all_confirmation_rows,history_plus_shuffled_network_minus_history_only,frequency_mae,-0.00019515904258181338,"[-0.00114540384426117, 0.0009249003356973965]",12,True
+all_confirmation_rows,history_plus_shuffled_network_minus_history_only,target_clone_brier,-6.769521494973581e-06,"[-0.0005622062847314976, 0.0006092956760574284]",12,True
+all_confirmation_rows,history_plus_shuffled_network_minus_history_only,target_clone_log_loss,-0.00027540106632796546,"[-0.0015666284687643175, 0.001153290897089447]",12,True
+cutoff_regulator_record_subset,history_plus_network_minus_history_only,frequency_mae,0.016170526076182547,"[0.0043503508577128055, 0.03139555119587453]",10,True
+cutoff_regulator_record_subset,history_plus_network_minus_history_only,target_clone_brier,0.009266773298173091,"[0.002644151192949146, 0.018498546120787093]",10,True
+cutoff_regulator_record_subset,history_plus_network_minus_history_only,target_clone_log_loss,0.02254185414992708,"[0.006211525945935004, 0.04412932455823126]",10,True
+cutoff_regulator_record_subset,history_plus_shuffled_network_minus_history_only,frequency_mae,-0.00879071876839053,"[-0.02182722613855855, 0.004074380471598034]",10,True
+cutoff_regulator_record_subset,history_plus_shuffled_network_minus_history_only,target_clone_brier,-0.0045618606232578785,"[-0.01242597494162362, 0.002916390440763808]",10,True
+cutoff_regulator_record_subset,history_plus_shuffled_network_minus_history_only,target_clone_log_loss,-0.013589121439754237,"[-0.032825625861174025, 0.00453807114978093]",10,True

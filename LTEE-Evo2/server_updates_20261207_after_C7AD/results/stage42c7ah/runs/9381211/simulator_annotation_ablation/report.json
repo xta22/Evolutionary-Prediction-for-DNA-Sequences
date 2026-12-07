@@ -1,0 +1,131 @@
+{
+  "status": "EXPLORATORY_C7AN_SIMULATOR_COMPLEX_ANNOTATION_ABLATION",
+  "conditions": [
+    "no_annotation",
+    "complex_annotation",
+    "shuffled_complex_annotation"
+  ],
+  "architectures": [
+    "per_variant_gru",
+    "cross_variant_latent_attention_gru"
+  ],
+  "train_seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017
+  ],
+  "calibration_seeds": [
+    1018,
+    1019,
+    1020,
+    1021,
+    1022,
+    1023
+  ],
+  "test_seeds": [
+    1024,
+    1025,
+    1026,
+    1027,
+    1028,
+    1029
+  ],
+  "scenarios": [
+    "neutral",
+    "context_mutation",
+    "tag_selection",
+    "epistasis"
+  ],
+  "validation": "Same seed-held-out train/calibration/test splits for every arm; calibrate persistence blend on calibration seeds only.",
+  "annotation_representation": "Typed categorical tokens embedded and mean-pooled per variant; true/shuffled annotations are fixed static features.",
+  "shuffling": "Permute complete annotation bundles across variants within each scenario-seed-population run, using a fixed seed; preserves bundle frequencies while breaking variant-to-annotation alignment.",
+  "vocabulary": "Built from training-seed annotation tokens only; unseen calibration/test tokens map to UNK.",
+  "complex_annotation_fields": [
+    "mutation class",
+    "consequence",
+    "overlapping features",
+    "gene/locus/product",
+    "upstream/CDS context",
+    "eggNOG functional terms"
+  ],
+  "device": "cuda",
+  "epochs": 40,
+  "hidden_dim": 32,
+  "latent_count": 32,
+  "data_counts": {
+    "neutral": {
+      "train_folds": 967,
+      "calibration_folds": 323,
+      "test_folds": 336,
+      "train_candidate_rows": 8930,
+      "calibration_candidate_rows": 2939,
+      "test_candidate_rows": 2971
+    },
+    "context_mutation": {
+      "train_folds": 987,
+      "calibration_folds": 321,
+      "test_folds": 319,
+      "train_candidate_rows": 8434,
+      "calibration_candidate_rows": 2715,
+      "test_candidate_rows": 2425
+    },
+    "tag_selection": {
+      "train_folds": 974,
+      "calibration_folds": 326,
+      "test_folds": 323,
+      "train_candidate_rows": 8509,
+      "calibration_candidate_rows": 2807,
+      "test_candidate_rows": 2587
+    },
+    "epistasis": {
+      "train_folds": 968,
+      "calibration_folds": 329,
+      "test_folds": 329,
+      "train_candidate_rows": 8472,
+      "calibration_candidate_rows": 2597,
+      "test_candidate_rows": 2799
+    }
+  },
+  "vocabulary_sizes": {
+    "neutral__no_annotation": 1,
+    "neutral__complex_annotation": 1959,
+    "neutral__shuffled_complex_annotation": 1959,
+    "context_mutation__no_annotation": 1,
+    "context_mutation__complex_annotation": 1878,
+    "context_mutation__shuffled_complex_annotation": 1878,
+    "tag_selection__no_annotation": 1,
+    "tag_selection__complex_annotation": 1888,
+    "tag_selection__shuffled_complex_annotation": 1888,
+    "epistasis__no_annotation": 1,
+    "epistasis__complex_annotation": 1896,
+    "epistasis__shuffled_complex_annotation": 1896
+  },
+  "limitations": [
+    "Database annotations describe simulated mutations' reference-genome context; they are not simulated fitness effects.",
+    "The simulator's selection mechanisms are not defined by these annotations, so this is an information-transfer ablation rather than a positive-control causal test.",
+    "Six held-out seeds are the independent test units; uncertainty remains substantial.",
+    "No restricted simulator truth is read by this model-training script."
+  ],
+  "outputs": [
+    "heldout_fold_metrics.csv",
+    "model_selections.csv",
+    "summary_by_scenario.csv",
+    "paired_annotation_deltas_by_scenario.csv",
+    "model checkpoints"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "status": "EXPLORATORY_LTEE_REGULONDB_DIRECT_SITE_FEATURE_ABLATION",
+  "network_scope": "All mapped TF-RISet site-overlap records supplied in variant_regulatory_site_hits.csv; variant summaries cover 180 SNPs / 298 interaction-hit rows.",
+  "models": [
+    "history_only",
+    "history_plus_regulondb_site",
+    "history_plus_shuffled_site"
+  ],
+  "network_features": [
+    "n_site_edges",
+    "n_unique_regulators",
+    "n_unique_targets",
+    "n_activator_edges",
+    "n_repressor_edges",
+    "n_confidence_C",
+    "n_confidence_S",
+    "n_confidence_W",
+    "n_confidence_unknown",
+    "n_type_TF_promoter",
+    "n_type_TF_gene",
+    "n_type_TF_TU"
+  ],
+  "validation": "Nested leave-one-population-out; fit on TRAIN_CANDIDATE rows from other populations, select alpha and persistence blend on CALIBRATION_CANDIDATE rows from other populations, score CONFIRMATION_CANDIDATE rows in held-out population.",
+  "head": "Weighted fractional-BCE logistic ridge; target_clone_count weights; alpha and persistence blend selected on calibration data.",
+  "n_forecast_rows_read": 25355,
+  "n_usable_rows": 25355,
+  "n_populations": 12,
+  "n_unique_forecast_variants": 12060,
+  "n_unique_hit_variants": 180,
+  "n_hit_variants_present_in_forecasts": 180,
+  "n_hit_variants_absent_from_forecasts": 0,
+  "n_test_rows_with_site_hit": 233,
+  "shuffle_seed": 74193,
+  "limitations": [
+    "A site overlap is not proof that the SNP changes TF binding or expression; no ref/alt motif-affinity delta is calculated.",
+    "RegulonDB edges and coordinates are transferred from K-12 to REL606; biological activity in REL606 is not experimentally validated.",
+    "Only 12 population clusters; intervals are exploratory.",
+    "This predicts frequencies of forecasted variants, not de novo mutation rate.",
+    "Rows without direct site hits receive zero site-feature counts; zeros mean no mapped overlap in this supplied table."
+  ],
+  "outputs": [
+    "heldout_predictions.csv",
+    "model_selections.csv",
+    "population_metrics.csv",
+    "overall_model_metrics.csv",
+    "paired_deltas.csv"
+  ]
+}

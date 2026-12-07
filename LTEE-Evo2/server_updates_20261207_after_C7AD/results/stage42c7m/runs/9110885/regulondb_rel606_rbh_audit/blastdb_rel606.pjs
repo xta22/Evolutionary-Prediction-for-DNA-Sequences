@@ -1,0 +1,24 @@
+{
+  "version": "1.2",
+  "dbname": "blastdb_rel606",
+  "dbtype": "Protein",
+  "db-version": 5,
+  "description": "/N/u/xta1/BigRed200/stage42c7m/runs/9110885/regulondb_rel606_rbh_audit/REL606_protein.faa",
+  "number-of-letters": 1333824,
+  "number-of-sequences": 4209,
+  "last-updated": "2026-12-04T15:40:00",
+  "number-of-volumes": 1,
+  "bytes-total": 2316309,
+  "bytes-to-cache": 1371882,
+  "files": [
+    "blastdb_rel606.pdb",
+    "blastdb_rel606.phr",
+    "blastdb_rel606.pin",
+    "blastdb_rel606.pog",
+    "blastdb_rel606.pos",
+    "blastdb_rel606.pot",
+    "blastdb_rel606.psq",
+    "blastdb_rel606.ptf",
+    "blastdb_rel606.pto"
+  ]
+}

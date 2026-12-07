@@ -1,0 +1,9 @@
+{
+  "status": "CUTOFF_REGULATOR_FEATURE_COVERAGE_SUMMARY",
+  "selected_test_split": "CONFIRMATION_CANDIDATE",
+  "n_test_rows": 14600,
+  "n_populations": 12,
+  "n_network_edge_records": 1484,
+  "definition": "A regulator frequency is covered only if its variant has a forecast row at the same population and cutoff. Nonzero means observed cutoff_frequency > 0.",
+  "output": "/N/u/xta1/BigRed200/stage42c7m/runs/9110885/regulondb_network_feature_coverage/feature_coverage_by_population.csv"
+}

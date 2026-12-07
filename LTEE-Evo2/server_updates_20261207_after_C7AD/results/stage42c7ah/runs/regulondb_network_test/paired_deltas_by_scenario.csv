@@ -1,0 +1,25 @@
+scenario,comparison,metric,mean_paired_test_seed_delta,test_seed_bootstrap_95pct_ci,n_test_seeds,negative_favors_left
+neutral,history_plus_network_minus_history_only,frequency_mae,-3.2580121519671285e-07,"[-3.5916051576370908e-06, 2.7154841070551466e-06]",6,True
+neutral,history_plus_network_minus_history_only,target_clone_brier,2.061633648277328e-07,"[-9.48584611143675e-08, 5.471045229798575e-07]",6,True
+neutral,history_plus_network_minus_history_only,target_clone_log_loss,4.6433946364910866e-07,"[-1.4739811711311317e-06, 2.5678448746328333e-06]",6,True
+neutral,history_plus_shuffled_network_minus_history_only,frequency_mae,1.8424832738412472e-07,"[-2.4168261456321053e-06, 3.2774605156808806e-06]",6,True
+neutral,history_plus_shuffled_network_minus_history_only,target_clone_brier,2.8739073122587694e-07,"[1.4391098750091898e-07, 5.542132169959746e-07]",6,True
+neutral,history_plus_shuffled_network_minus_history_only,target_clone_log_loss,9.212403214835704e-07,"[-1.1315674809664333e-06, 3.615876233389881e-06]",6,True
+context_mutation,history_plus_network_minus_history_only,frequency_mae,-1.7612840898847265e-08,"[-6.371832916533584e-07, 5.519206549618102e-07]",6,True
+context_mutation,history_plus_network_minus_history_only,target_clone_brier,-9.33997212427054e-09,"[-3.432231150838604e-08, 1.1914960750447514e-08]",6,True
+context_mutation,history_plus_network_minus_history_only,target_clone_log_loss,-2.3878829077256247e-08,"[-7.620542410470554e-07, 7.005810870527873e-07]",6,True
+context_mutation,history_plus_shuffled_network_minus_history_only,frequency_mae,-6.792811319510095e-09,"[-2.6568890974249204e-07, 2.5975688230899196e-07]",6,True
+context_mutation,history_plus_shuffled_network_minus_history_only,target_clone_brier,-5.8144326607496395e-09,"[-1.9272301672633786e-08, 5.3296775459390116e-09]",6,True
+context_mutation,history_plus_shuffled_network_minus_history_only,target_clone_log_loss,8.173313513840097e-09,"[-3.757658335462599e-07, 3.827796697132106e-07]",6,True
+tag_selection,history_plus_network_minus_history_only,frequency_mae,-1.553308405163878e-06,"[-2.938240650440909e-06, -2.0379683677492858e-07]",6,True
+tag_selection,history_plus_network_minus_history_only,target_clone_brier,2.900880757264121e-08,"[-1.7673867864027049e-07, 2.477304642088905e-07]",6,True
+tag_selection,history_plus_network_minus_history_only,target_clone_log_loss,-2.3399044453651743e-06,"[-3.999465129176973e-06, -7.252020146926307e-07]",6,True
+tag_selection,history_plus_shuffled_network_minus_history_only,frequency_mae,-1.7994652772784666e-06,"[-3.3642770598651256e-06, -3.1399395140358177e-07]",6,True
+tag_selection,history_plus_shuffled_network_minus_history_only,target_clone_brier,3.102023717335584e-08,"[-1.9194816749483015e-07, 2.6790436856337477e-07]",6,True
+tag_selection,history_plus_shuffled_network_minus_history_only,target_clone_log_loss,-2.639980198404964e-06,"[-4.47154799106698e-06, -8.714546961043531e-07]",6,True
+epistasis,history_plus_network_minus_history_only,frequency_mae,2.1971257380574865e-06,"[-2.3038123204053254e-07, 4.431421079593989e-06]",6,True
+epistasis,history_plus_network_minus_history_only,target_clone_brier,2.553931675084639e-07,"[4.027397235064484e-08, 4.7256713908481674e-07]",6,True
+epistasis,history_plus_network_minus_history_only,target_clone_log_loss,2.9958123710614737e-06,"[3.973332163992778e-07, 5.59429152572367e-06]",6,True
+epistasis,history_plus_shuffled_network_minus_history_only,frequency_mae,3.830011806020088e-06,"[9.196343927530146e-08, 7.430162568325967e-06]",6,True
+epistasis,history_plus_shuffled_network_minus_history_only,target_clone_brier,4.010209817744669e-07,"[6.076431252061375e-08, 7.413332762940192e-07]",6,True
+epistasis,history_plus_shuffled_network_minus_history_only,target_clone_log_loss,5.052927880964374e-06,"[9.281246533745837e-07, 9.396787336828314e-06]",6,True

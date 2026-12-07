@@ -1,0 +1,29 @@
+{
+  "status": "REL606_REGULONDB_TF_GENE_COVERAGE_SCREEN",
+  "scope": "TF-RISet type=TF-gene only; TF-promoter and TF-TU omitted",
+  "mapping": "Exact K-12 gene-symbol lookup in K-12 CDS GFF, followed by K-12 protein ID to candidate REL606 locus mapping using the supplied reciprocal-best-hit table.",
+  "edge_rows": 1484,
+  "mapping_status": {
+    "both_mapped": 1318,
+    "regulator_only_mapped": 110,
+    "target_only_mapped": 48,
+    "neither_mapped": 8
+  },
+  "edges_with_regulator_mutation": 1183,
+  "edges_with_target_mutation": 1117,
+  "edges_with_both_endpoint_mutations": 900,
+  "unique_regulator_variants": 117,
+  "unique_target_variants": 2312,
+  "unique_regulator_forecast_rows": 220,
+  "unique_target_forecast_rows": 4272,
+  "outputs": [
+    "tf_gene_edges_rel606.csv",
+    "report.json"
+  ],
+  "limitations": [
+    "RBH is candidate orthology, not curated orthology.",
+    "Gene symbols are matched exactly after case folding.",
+    "Only protein-coding TF-gene edges are counted; cis binding-site coordinates are not lifted to REL606.",
+    "RegulonDB relationships are K-12 evidence and do not prove the same regulatory activity in REL606."
+  ]
+}

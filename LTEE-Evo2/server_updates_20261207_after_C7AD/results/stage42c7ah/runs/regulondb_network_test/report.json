@@ -1,0 +1,125 @@
+{
+  "status": "EXPLORATORY_C7AH_REGULONDB_NETWORK_FEATURE_TEST",
+  "network_source": "/N/u/xta1/BigRed200/stage42c7m/runs/9110885/regulondb_tf_gene_coverage/tf_gene_edges_rel606.csv",
+  "network_mapping": "REL606 candidate loci from K-12 RegulonDB TF-gene edges via RBH; simulator gene_tag is REL606 locus tag.",
+  "models": [
+    "history_only",
+    "history_plus_network",
+    "history_plus_shuffled_network"
+  ],
+  "head": "Weighted fractional-BCE logistic ridge, alpha=0.1; persistence blend selected on calibration seeds.",
+  "seed_split": {
+    "train": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011,
+      1012,
+      1013,
+      1014,
+      1015,
+      1016,
+      1017
+    ],
+    "calibration": [
+      1018,
+      1019,
+      1020,
+      1021,
+      1022,
+      1023
+    ],
+    "test": [
+      1024,
+      1025,
+      1026,
+      1027,
+      1028,
+      1029
+    ]
+  },
+  "scenarios": [
+    "neutral",
+    "context_mutation",
+    "tag_selection",
+    "epistasis"
+  ],
+  "data_counts": {
+    "neutral": {
+      "train_rows": 8930,
+      "calibration_rows": 2939,
+      "test_rows": 2971,
+      "test_rows_with_any_cutoff_regulator_q": 0,
+      "test_seeds": [
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029
+      ]
+    },
+    "context_mutation": {
+      "train_rows": 8434,
+      "calibration_rows": 2715,
+      "test_rows": 2425,
+      "test_rows_with_any_cutoff_regulator_q": 0,
+      "test_seeds": [
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029
+      ]
+    },
+    "tag_selection": {
+      "train_rows": 8509,
+      "calibration_rows": 2807,
+      "test_rows": 2587,
+      "test_rows_with_any_cutoff_regulator_q": 0,
+      "test_seeds": [
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029
+      ]
+    },
+    "epistasis": {
+      "train_rows": 8472,
+      "calibration_rows": 2597,
+      "test_rows": 2799,
+      "test_rows_with_any_cutoff_regulator_q": 0,
+      "test_seeds": [
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029
+      ]
+    }
+  },
+  "key_interpretation_limit": "Existing simulator fitness is tag-based, not RegulonDB-edge-based. This tests whether real mapped network features generalize in these scenarios; it is not a positive-control test of a network-causal mechanism.",
+  "limitations": [
+    "Only six test seeds in the expanded split; bootstrap is exploratory.",
+    "RegulonDB edges are transferred from K-12 to REL606 by candidate RBH mapping.",
+    "Existing tag_selection and epistasis mechanisms do not use RegulonDB edges.",
+    "Only point mutations and the existing simulator scenarios are included."
+  ],
+  "outputs": [
+    "heldout_seed_metrics.csv",
+    "model_selections.csv",
+    "paired_deltas_by_scenario.csv"
+  ]
+}

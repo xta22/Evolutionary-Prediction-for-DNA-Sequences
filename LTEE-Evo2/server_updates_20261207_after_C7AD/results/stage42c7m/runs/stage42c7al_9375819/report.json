@@ -1,0 +1,45 @@
+{
+  "status": "EXPLORATORY_LTEE_CROSS_VARIANT_GRU_LOPO",
+  "models": {
+    "persistence": "Predict cutoff_frequency.",
+    "per_variant_gru": "Shared GRU reads each mutation's own frequency history; no communication between mutations.",
+    "cross_variant_latent_attention_gru": "At every historical snapshot, variant tokens attend to 32 learned global latent tokens that summarize and redistribute information across variants; then a temporal GRU forecasts each variant."
+  },
+  "features": "Per-variant sampled q, clone sample count, generation, generation gap, observed-history mask, normalized coordinate and ref/alt identity.",
+  "validation": "Nested leave-one-population-out; train on TRAIN_CANDIDATE rows from the other populations, select persistence blend on their CALIBRATION_CANDIDATE rows, score held-out CONFIRMATION_CANDIDATE rows.",
+  "loss": "Fractional binary cross entropy; equal population and snapshot weighting during training. Metrics are macro averaged by snapshot then population.",
+  "n_populations": 12,
+  "n_forecast_rows": 25355,
+  "split_counts": {
+    "TRAIN_CANDIDATE": {
+      "snapshot_groups": 72,
+      "variant_rows": 5854
+    },
+    "CALIBRATION_CANDIDATE": {
+      "snapshot_groups": 16,
+      "variant_rows": 4250
+    },
+    "CONFIRMATION_CANDIDATE": {
+      "snapshot_groups": 31,
+      "variant_rows": 15251
+    }
+  },
+  "n_confirmation_snapshot_groups": 31,
+  "attention_latent_count": 32,
+  "hidden_dim": 32,
+  "epochs": 30,
+  "device": "cuda",
+  "limitations": [
+    "The cross-site module is a linear-memory latent bottleneck adaptation, not full all-pairs self-attention; full attention is quadratic and impractical for thousands of LTEE variants per snapshot.",
+    "The attention can learn predictive co-movement, not causal gene regulation.",
+    "This is development evidence on previously inspected LTEE outcomes; only 12 population clusters.",
+    "No Evo2, annotation, RegulonDB, or clone-level pairwise co-occurrence features are included."
+  ],
+  "outputs": [
+    "heldout_predictions.csv",
+    "outer_model_selections.csv",
+    "overall_model_metrics.csv",
+    "paired_population_deltas.csv",
+    "per-fold model checkpoints"
+  ]
+}

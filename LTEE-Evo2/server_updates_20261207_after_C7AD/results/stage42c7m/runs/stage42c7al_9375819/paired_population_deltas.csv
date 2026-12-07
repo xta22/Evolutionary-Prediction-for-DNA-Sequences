@@ -1,0 +1,10 @@
+comparison,metric,mean_paired_population_delta,population_cluster_bootstrap_95pct_ci,n_population_clusters,negative_favors_left
+per_variant_gru_minus_persistence,frequency_mae,0.024898152078773262,"[-0.003951963190669302, 0.06271939949839309]",12,True
+per_variant_gru_minus_persistence,target_clone_brier,0.01132343487520216,"[-0.00020745130773331863, 0.024284765930516622]",12,True
+per_variant_gru_minus_persistence,target_clone_log_loss,-0.06903799112197452,"[-0.24407356184431628, 0.04585134263333709]",12,True
+cross_variant_latent_attention_gru_minus_per_variant_gru,frequency_mae,0.03431526225415294,"[0.0055126007329741045, 0.07578339198397532]",12,True
+cross_variant_latent_attention_gru_minus_per_variant_gru,target_clone_brier,0.027104332220814792,"[0.00018279784501477693, 0.05847296607799343]",12,True
+cross_variant_latent_attention_gru_minus_per_variant_gru,target_clone_log_loss,0.19039873388771722,"[-0.0006933938948445427, 0.48510341789171046]",12,True
+cross_variant_latent_attention_gru_minus_persistence,frequency_mae,0.059213414332926186,"[0.011661900102884927, 0.1327635033787146]",12,True
+cross_variant_latent_attention_gru_minus_persistence,target_clone_brier,0.038427767096016946,"[0.006655290763892534, 0.08056091140702179]",12,True
+cross_variant_latent_attention_gru_minus_persistence,target_clone_log_loss,0.1213607427657427,"[-0.19731416819353717, 0.5158172508733754]",12,True

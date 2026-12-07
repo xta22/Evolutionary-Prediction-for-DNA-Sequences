@@ -1,0 +1,40 @@
+{
+  "status": "EXPLORATORY_CUTOFF_SAFE_REGULONDB_NETWORK_ABLATION",
+  "models": [
+    "history_only",
+    "history_plus_network",
+    "history_plus_shuffled_network"
+  ],
+  "validation": "Outer leave-one-population-out; fit on TRAIN_CANDIDATE rows from other populations and score the selected confirmation split in the held-out population.",
+  "selected_test_split": "CONFIRMATION_CANDIDATE",
+  "head": "Weighted fractional-BCE logistic ridge; fixed alpha=0.1.",
+  "network_features": [
+    "mapped TF-gene edge count for target variant",
+    "mapped regulator locus count",
+    "linked regulator variant cutoff records available",
+    "maximum linked regulator cutoff frequency",
+    "maximum activator-linked regulator cutoff frequency",
+    "maximum repressor-linked regulator cutoff frequency"
+  ],
+  "n_forecast_rows": 21258,
+  "n_populations": 12,
+  "n_edge_rows": 1484,
+  "split_row_counts": {
+    "TRAIN_CANDIDATE": 2518,
+    "CALIBRATION_CANDIDATE": 4140,
+    "CONFIRMATION_CANDIDATE": 14600
+  },
+  "shuffle_seed": 74193,
+  "limitations": [
+    "A missing regulator-variant cutoff record is unavailable, not an observed zero.",
+    "RegulonDB edges are K-12-derived and transferred by candidate RBH mapping.",
+    "A regulator-gene mutation is not necessarily functional; consequences are not filtered in this screen.",
+    "The shuffled-edge result uses one seeded permutation and is exploratory.",
+    "Predictive association does not establish causal regulation in REL606."
+  ],
+  "outputs": [
+    "population_metrics.csv",
+    "paired_deltas.csv",
+    "report.json"
+  ]
+}

@@ -1,0 +1,9 @@
+scenario,model,selected_persistence_blend,calibration_seed_macro_log_loss,n_train_folds,n_calibration_folds,n_test_folds
+neutral,per_variant_gru,0.75,0.040590325251297556,967,323,336
+neutral,cross_variant_latent_attention_gru,0.25,0.04043955665178375,967,323,336
+context_mutation,per_variant_gru,0.5,0.06566207081178738,987,321,319
+context_mutation,cross_variant_latent_attention_gru,0.5,0.0664307352685129,987,321,319
+tag_selection,per_variant_gru,0.75,0.04152530690780538,974,326,323
+tag_selection,cross_variant_latent_attention_gru,0.75,0.041357436058856605,974,326,323
+epistasis,per_variant_gru,0.5,0.06549463531919136,968,329,329
+epistasis,cross_variant_latent_attention_gru,0.25,0.06596441647900968,968,329,329

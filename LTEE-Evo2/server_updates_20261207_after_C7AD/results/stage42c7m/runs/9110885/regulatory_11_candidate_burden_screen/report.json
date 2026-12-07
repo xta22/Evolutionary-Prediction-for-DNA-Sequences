@@ -1,0 +1,21 @@
+{
+  "status": "EXPLORATORY_11_REGULATORY_CANDIDATE_TEMPORAL_BURDEN_SCREEN",
+  "n_candidate_variants": 11,
+  "n_candidates_found_in_forecast_rows": 11,
+  "candidate_ids_not_found": [],
+  "forecast_rows_read": 25355,
+  "rows_without_variant_id": 0,
+  "n_unique_population_transitions": 119,
+  "n_unique_variant_transition_records": 25355,
+  "burden_definition": "Sum cutoff_frequency/target_frequency once per unique variant per population transition. It approximates the expected number of observed SNP alleles per sampled clone among variants represented in forecast_rows.",
+  "critical_limit": "This is not a mutation-rate estimate: clone snapshots are not lineage matched, the variant universe is the forecast bundle, and burden changes can reflect selection, drift, sampling, gains, and losses. It only screens whether candidate-site frequencies co-occur with later cross-sectional burden changes.",
+  "inputs": {
+    "forecast_rows": "/N/u/xta1/BigRed200/stage42c7ab/runs/9169608/input_bundle/forecast_rows.csv",
+    "candidates": "/N/u/xta1/BigRed200/stage42c7ap_code/rel606_regulatory_11_candidate_review.csv"
+  },
+  "outputs": [
+    "candidate_interval_trajectories.csv",
+    "candidate_summary.csv",
+    "report.json"
+  ]
+}

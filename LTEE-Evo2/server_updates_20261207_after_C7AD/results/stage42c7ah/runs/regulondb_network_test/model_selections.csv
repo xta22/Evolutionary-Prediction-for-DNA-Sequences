@@ -1,0 +1,13 @@
+scenario,model,selected_persistence_blend,calibration_seed_macro_log_loss,n_train_rows,n_calibration_rows
+neutral,history_only,0.75,0.03836542119122489,8930,2939
+neutral,history_plus_network,0.75,0.03836024397883933,8930,2939
+neutral,history_plus_shuffled_network,0.75,0.0383614321804607,8930,2939
+context_mutation,history_only,0.75,0.06912296927544127,8434,2715
+context_mutation,history_plus_network,0.75,0.06912313551757578,8434,2715
+context_mutation,history_plus_shuffled_network,0.75,0.06912306061126638,8434,2715
+tag_selection,history_only,0.75,0.038161200349149875,8509,2807
+tag_selection,history_plus_network,0.75,0.03815948266586533,8509,2807
+tag_selection,history_plus_shuffled_network,0.75,0.038159332285161836,8509,2807
+epistasis,history_only,0.75,0.05890016192703331,8472,2597
+epistasis,history_plus_network,0.75,0.05889960946734341,8472,2597
+epistasis,history_plus_shuffled_network,0.75,0.05889992291071799,8472,2597

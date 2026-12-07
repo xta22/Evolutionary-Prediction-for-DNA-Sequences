@@ -1,0 +1,19 @@
+model,comparison,metric,mean_paired_population_delta,population_cluster_bootstrap_95pct_ci,n_population_clusters,negative_favors_left
+per_variant_gru,true_annotation_minus_no_annotation,frequency_mae,0.010656010732056083,"[-0.002544113209939631, 0.029997188829884752]",12,True
+per_variant_gru,true_annotation_minus_no_annotation,target_clone_brier,0.0022110996868838933,"[-0.006173140582266357, 0.011856630851819181]",12,True
+per_variant_gru,true_annotation_minus_no_annotation,target_clone_log_loss,-0.012459105334602191,"[-0.06887603175584676, 0.03701281162802359]",12,True
+per_variant_gru,shuffled_annotation_minus_no_annotation,frequency_mae,0.029164134663545366,"[0.008276757266651726, 0.05536196065422086]",12,True
+per_variant_gru,shuffled_annotation_minus_no_annotation,target_clone_brier,0.017704927147022567,"[0.0020627758612320815, 0.036053282811786956]",12,True
+per_variant_gru,shuffled_annotation_minus_no_annotation,target_clone_log_loss,0.043010091958257425,"[-0.022517942062838563, 0.10630101206957031]",12,True
+per_variant_gru,true_annotation_minus_shuffled_annotation,frequency_mae,-0.01850812393148928,"[-0.03405731110823882, -0.006303596469438748]",12,True
+per_variant_gru,true_annotation_minus_shuffled_annotation,target_clone_brier,-0.015493827460138677,"[-0.0323619376067912, -0.0038844513119326417]",12,True
+per_variant_gru,true_annotation_minus_shuffled_annotation,target_clone_log_loss,-0.055469197292859616,"[-0.12130489550003538, -0.011236658149086034]",12,True
+cross_variant_latent_attention_gru,true_annotation_minus_no_annotation,frequency_mae,-0.01575024707399281,"[-0.041235194063182226, 0.006815305129367031]",12,True
+cross_variant_latent_attention_gru,true_annotation_minus_no_annotation,target_clone_brier,-0.006554247829668201,"[-0.027172871675819284, 0.012154836897421618]",12,True
+cross_variant_latent_attention_gru,true_annotation_minus_no_annotation,target_clone_log_loss,-0.08628177505634642,"[-0.30731096883903297, 0.057001694772480474]",12,True
+cross_variant_latent_attention_gru,shuffled_annotation_minus_no_annotation,frequency_mae,-0.012749280257056262,"[-0.034685984220396905, 0.007493298422977952]",12,True
+cross_variant_latent_attention_gru,shuffled_annotation_minus_no_annotation,target_clone_brier,-0.008032782520023407,"[-0.025343185187605612, 0.007086478364897285]",12,True
+cross_variant_latent_attention_gru,shuffled_annotation_minus_no_annotation,target_clone_log_loss,-0.1010382788784792,"[-0.30941176463205927, 0.02202706156820183]",12,True
+cross_variant_latent_attention_gru,true_annotation_minus_shuffled_annotation,frequency_mae,-0.0030009668169365435,"[-0.013588717083787083, 0.007699589153917793]",12,True
+cross_variant_latent_attention_gru,true_annotation_minus_shuffled_annotation,target_clone_brier,0.0014785346903552065,"[-0.008536272028697249, 0.011724436007397905]",12,True
+cross_variant_latent_attention_gru,true_annotation_minus_shuffled_annotation,target_clone_log_loss,0.014756503822132776,"[-0.02008233359935553, 0.053418568709553985]",12,True

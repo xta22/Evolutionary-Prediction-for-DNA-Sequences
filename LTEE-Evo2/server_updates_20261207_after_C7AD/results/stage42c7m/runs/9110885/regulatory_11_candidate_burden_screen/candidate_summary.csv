@@ -1,0 +1,12 @@
+variant_id,position_1based,ref_alt,regulator,target_field,edge_confidence,priority,n_population_intervals_with_record,n_intervals_cutoff_frequency_nonzero,mean_cutoff_frequency_when_present,mean_candidate_frequency_change_when_present,mean_next_snapshot_burden_change_when_present,candidate_found_in_forecast_rows,interpretation
+var0007114,2672950,C>T,Fur,RDBECOLIGNC00821:recN,S,Priority 1 – direct mutagenesis candidate,1,1,0.5,-0.5,-25.5,1,"Descriptive only; no causal inference, lineage matching, or mutation-rate estimate."
+var0001952,720330,C>T,LexA,RDBECOLITUC03660:phr,W,"Priority 2 – repair, UV-context limited",1,1,0.5,-0.5,-134.5,1,"Descriptive only; no causal inference, lineage matching, or mutation-rate estimate."
+var0002833,1038052,A>G,LexA,RDBECOLITUC03172:sulA,W,Priority 3 – SOS response,1,1,0.5,-0.5,-2.0,1,"Descriptive only; no causal inference, lineage matching, or mutation-rate estimate."
+var0009563,3578676,A>C,LexA,RDBECOLITUC02677:dinQ,W,Priority 3 – SOS response,1,1,0.5,0.0,-89.5,1,"Descriptive only; no causal inference, lineage matching, or mutation-rate estimate."
+var0004551,1712575,T>C,CRP,RDBECOLITUC01792:sodB,W,Priority 4 – indirect oxidative-stress link,1,1,0.5,0.0,-24.0,1,"Descriptive only; no causal inference, lineage matching, or mutation-rate estimate."
+var0004632,1741703,A>C,Fur,RDBECOLITUC01916:sufABCDSE,C,Priority 4 – indirect Fe-S / stress link,1,1,0.5,0.0,-89.5,1,"Descriptive only; no causal inference, lineage matching, or mutation-rate estimate."
+var0004633,1741708,T>G,Fur,RDBECOLITUC01916:sufABCDSE,C,Priority 4 – indirect Fe-S / stress link,2,2,0.75,-0.25,-147.25,1,"Descriptive only; no causal inference, lineage matching, or mutation-rate estimate."
+var0004634,1741709,T>G,Fur,RDBECOLITUC01916:sufABCDSE,C,Priority 4 – indirect Fe-S / stress link,1,1,0.5,-0.5,-128.0,1,"Descriptive only; no causal inference, lineage matching, or mutation-rate estimate."
+var0004635,1741713,A>C,Fur,RDBECOLITUC01916:sufABCDSE,C,Priority 4 – indirect Fe-S / stress link,1,1,0.5,0.5,40.5,1,"Descriptive only; no causal inference, lineage matching, or mutation-rate estimate."
+var0004637,1741821,A>G,IscR,RDBECOLITUC01916:sufABCDSE,S,Priority 4 – indirect Fe-S / stress link,2,2,1.0,0.0,-48.0,1,"Descriptive only; no causal inference, lineage matching, or mutation-rate estimate."
+var0011837,4557027,T>G,Nac,RDBECOLIGNC00566:mcrB,S,Priority 5 – lower mutation-rate specificity,1,1,0.5,0.5,40.5,1,"Descriptive only; no causal inference, lineage matching, or mutation-rate estimate."

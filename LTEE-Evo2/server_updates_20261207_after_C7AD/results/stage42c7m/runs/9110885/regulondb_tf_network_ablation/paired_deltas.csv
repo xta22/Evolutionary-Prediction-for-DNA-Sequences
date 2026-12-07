@@ -1,0 +1,7 @@
+comparison,metric,mean_paired_population_delta,population_cluster_bootstrap_95pct_ci,n_population_clusters,negative_favors_network_model
+history_plus_network_minus_history_only,frequency_mae,0.00026691869664301204,"[-3.448040829998372e-05, 0.000621261319419453]",12,True
+history_plus_network_minus_history_only,target_clone_brier,0.00017405044912621043,"[-3.115076682888521e-05, 0.0003892198343552984]",12,True
+history_plus_network_minus_history_only,target_clone_log_loss,0.00037178065003439414,"[-0.00012915286391871833, 0.0008637621076903407]",12,True
+history_plus_shuffled_network_minus_history_only,frequency_mae,-0.00019515904258181338,"[-0.00114540384426117, 0.0009249003356973965]",12,True
+history_plus_shuffled_network_minus_history_only,target_clone_brier,-6.769521494973581e-06,"[-0.0005622062847314976, 0.0006092956760574284]",12,True
+history_plus_shuffled_network_minus_history_only,target_clone_log_loss,-0.00027540106632796546,"[-0.0015666284687643175, 0.001153290897089447]",12,True

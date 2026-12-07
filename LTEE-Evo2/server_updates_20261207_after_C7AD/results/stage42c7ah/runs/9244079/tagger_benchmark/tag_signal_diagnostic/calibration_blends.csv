@@ -1,0 +1,25 @@
+scenario,architecture,tag_input,selected_persistence_blend,calibration_macro_log_loss,n_train_folds,n_calibration_folds,n_test_folds,selected_gru_fraction,selected_persistence_fraction,interpretation
+neutral,per_variant_gru,none,0.75,0.040164826758304746,967,323,336,0.75,0.25,mixture of GRU and persistence
+neutral,per_variant_gru,functional_tag,0.5,0.04029503883281904,967,323,336,0.5,0.5,mixture of GRU and persistence
+neutral,per_variant_gru,functional_tag_shuffled,0.5,0.04055663009478126,967,323,336,0.5,0.5,mixture of GRU and persistence
+neutral,cross_variant_attention_gru,none,0.25,0.040285051171890275,967,323,336,0.25,0.75,mixture of GRU and persistence
+neutral,cross_variant_attention_gru,functional_tag,0.5,0.04061748567102071,967,323,336,0.5,0.5,mixture of GRU and persistence
+neutral,cross_variant_attention_gru,functional_tag_shuffled,0.5,0.040353657826000075,967,323,336,0.5,0.5,mixture of GRU and persistence
+context_mutation,per_variant_gru,none,0.5,0.06559788200236334,987,321,319,0.5,0.5,mixture of GRU and persistence
+context_mutation,per_variant_gru,functional_tag,0.5,0.06629063980326848,987,321,319,0.5,0.5,mixture of GRU and persistence
+context_mutation,per_variant_gru,functional_tag_shuffled,0.5,0.06608055196646791,987,321,319,0.5,0.5,mixture of GRU and persistence
+context_mutation,cross_variant_attention_gru,none,0.5,0.06599994343003983,987,321,319,0.5,0.5,mixture of GRU and persistence
+context_mutation,cross_variant_attention_gru,functional_tag,0.25,0.06641022003715341,987,321,319,0.25,0.75,mixture of GRU and persistence
+context_mutation,cross_variant_attention_gru,functional_tag_shuffled,0.25,0.06610820735612896,987,321,319,0.25,0.75,mixture of GRU and persistence
+tag_selection,per_variant_gru,none,0.5,0.04128160730460453,974,326,323,0.5,0.5,mixture of GRU and persistence
+tag_selection,per_variant_gru,functional_tag,0.5,0.04172304790428752,974,326,323,0.5,0.5,mixture of GRU and persistence
+tag_selection,per_variant_gru,functional_tag_shuffled,0.5,0.04258807162896378,974,326,323,0.5,0.5,mixture of GRU and persistence
+tag_selection,cross_variant_attention_gru,none,0.25,0.04152822121771205,974,326,323,0.25,0.75,mixture of GRU and persistence
+tag_selection,cross_variant_attention_gru,functional_tag,0.5,0.04121485468608343,974,326,323,0.5,0.5,mixture of GRU and persistence
+tag_selection,cross_variant_attention_gru,functional_tag_shuffled,0.5,0.04146438775220074,974,326,323,0.5,0.5,mixture of GRU and persistence
+epistasis,per_variant_gru,none,0.5,0.0655399463298957,968,329,329,0.5,0.5,mixture of GRU and persistence
+epistasis,per_variant_gru,functional_tag,0.5,0.06597130542715891,968,329,329,0.5,0.5,mixture of GRU and persistence
+epistasis,per_variant_gru,functional_tag_shuffled,0.25,0.06637678337526126,968,329,329,0.25,0.75,mixture of GRU and persistence
+epistasis,cross_variant_attention_gru,none,0.5,0.06553736265543068,968,329,329,0.5,0.5,mixture of GRU and persistence
+epistasis,cross_variant_attention_gru,functional_tag,0.5,0.06551111573852635,968,329,329,0.5,0.5,mixture of GRU and persistence
+epistasis,cross_variant_attention_gru,functional_tag_shuffled,0.5,0.0656524814380262,968,329,329,0.5,0.5,mixture of GRU and persistence

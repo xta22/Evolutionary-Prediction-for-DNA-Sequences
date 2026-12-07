@@ -1,0 +1,50 @@
+{
+  "status": "EXPLORATORY_LTEE_TEMPORAL_GRU_REGULONDB_SITE_ABLATION",
+  "models": [
+    "history_gru",
+    "history_plus_site_gru",
+    "history_plus_shuffled_site_gru"
+  ],
+  "temporal_model": "Per-variant GRU over pre-cutoff observed q, generation and generation gap; static site summary concatenated to GRU state.",
+  "site_features": [
+    "n_site_edges",
+    "n_unique_regulators",
+    "n_unique_targets",
+    "n_activator_edges",
+    "n_repressor_edges",
+    "n_confidence_C",
+    "n_confidence_S",
+    "n_confidence_W",
+    "n_confidence_unknown",
+    "n_type_TF_promoter",
+    "n_type_TF_gene",
+    "n_type_TF_TU"
+  ],
+  "network_scope": "298 TF-RISet overlap records summarized over 180 distinct SNPs.",
+  "validation": "Nested leave-one-population-out with existing TRAIN_CANDIDATE / CALIBRATION_CANDIDATE / CONFIRMATION_CANDIDATE rows.",
+  "target": "Target frequency of an already represented SNP, not de-novo mutation rate.",
+  "n_forecast_rows_read": 25355,
+  "n_usable_rows": 25355,
+  "n_populations": 12,
+  "n_unique_variants": 12060,
+  "n_site_hit_variants_present": 180,
+  "n_test_site_hit_rows": 233,
+  "device": "cuda",
+  "epochs": 30,
+  "batch_size": 256,
+  "conflicting_duplicate_snapshot_frequency_keys": 0,
+  "rows_missing_cutoff_in_reconstructed_history": 0,
+  "limitations": [
+    "This is a per-variant temporal GRU, not cross-variant graph message passing.",
+    "Site features are aggregate counts, not regulator/target identity embeddings or 2-hop network edges.",
+    "SNP overlap is not proof of motif disruption, changed expression, or causal regulatory effect.",
+    "Only 12 population clusters; results remain exploratory."
+  ],
+  "outputs": [
+    "heldout_predictions.csv",
+    "model_selections.csv",
+    "population_metrics.csv",
+    "overall_model_metrics.csv",
+    "paired_deltas.csv"
+  ]
+}

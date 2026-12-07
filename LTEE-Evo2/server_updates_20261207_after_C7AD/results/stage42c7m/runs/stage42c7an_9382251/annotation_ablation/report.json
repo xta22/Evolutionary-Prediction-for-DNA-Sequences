@@ -1,0 +1,55 @@
+{
+  "status": "EXPLORATORY_LTEE_COMPLEX_ANNOTATION_LOPO_ABLATION",
+  "annotation_conditions": {
+    "no_annotation": "Zero vector appended to coordinate/allele features.",
+    "true_annotation": "True annotation terms from REL606/eggNOG annotation table.",
+    "shuffled_annotation": "Annotation vectors randomly reassigned among variant IDs with a fixed seed; marginal feature distribution retained."
+  },
+  "annotation_encoding": "Structured categorical and functional terms are tokenized, signed-hashed into 256 dimensions, L2-normalized, and passed through trainable model input layers.",
+  "models": [
+    "per_variant_gru",
+    "cross_variant_latent_attention_gru"
+  ],
+  "validation": "Nested leave-one-population-out; TRAIN_CANDIDATE rows from other populations fit the model; CALIBRATION_CANDIDATE rows select persistence blend; held-out CONFIRMATION_CANDIDATE rows are scored.",
+  "n_annotation_rows": 12060,
+  "n_annotated_variants": 12060,
+  "n_annotations_generated_for_history_variants_missing_from_source_table": 545,
+  "n_history_rows": 25355,
+  "n_populations": 12,
+  "split_counts": {
+    "TRAIN_CANDIDATE": {
+      "snapshot_groups": 72,
+      "variant_rows": 5854
+    },
+    "CALIBRATION_CANDIDATE": {
+      "snapshot_groups": 16,
+      "variant_rows": 4250
+    },
+    "CONFIRMATION_CANDIDATE": {
+      "snapshot_groups": 31,
+      "variant_rows": 15251
+    }
+  },
+  "device": "cuda",
+  "epochs": 30,
+  "hash_dim": 256,
+  "hidden_dim": 32,
+  "input_sha256": {
+    "histories": "82a5e01ddad4252dfa841123dfd9a68a5b999e8c2e3e3f45c04054d578b35e67",
+    "annotations": "9fb149d46ca14b1798d449f4e22265a657b19c0e90dc5f2c7fe0ac0a81de9a76"
+  },
+  "limitations": [
+    "This tests predictive value of static annotations, not causal variant effects.",
+    "The hash representation can collide; the true-versus-shuffled comparison is the primary control.",
+    "Population-held-out validation allows a recurrent variant's static annotation to appear in training rows from another population.",
+    "Only 12 population clusters; confidence intervals are descriptive.",
+    "LTEE outcomes have already been inspected; this is development evidence, not a blind test."
+  ],
+  "outputs": [
+    "heldout_predictions.csv",
+    "outer_model_selections.csv",
+    "overall_model_metrics.csv",
+    "paired_annotation_deltas.csv",
+    "model checkpoints"
+  ]
+}

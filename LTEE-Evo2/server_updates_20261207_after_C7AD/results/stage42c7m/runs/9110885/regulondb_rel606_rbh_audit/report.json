@@ -1,0 +1,54 @@
+{
+  "status": "REL606_REGULONDB_RBH_COVERAGE_AUDIT",
+  "orthology_method": "Reciprocal unique best BLASTP hit; candidate orthology only, not curated orthology.",
+  "blastp_version": "blastp: 2.17.0+",
+  "inputs": {
+    "rel606_proteins": "/N/u/xta1/BigRed200/stage42c7m/regulondb_input/proteomes/REL606_protein.faa.gz",
+    "k12_proteins": "/N/u/xta1/BigRed200/stage42c7m/regulondb_input/proteomes/K12_MG1655_protein.faa.gz",
+    "rel606_gff": "/N/u/xta1/BigRed200/stage42c7m/regulondb_input/proteomes/REL606_genomic.gff.gz",
+    "k12_gff": "/N/u/xta1/BigRed200/stage42c7m/regulondb_input/proteomes/K12_MG1655_genomic.gff.gz",
+    "regulator_gene": "/N/u/xta1/BigRed200/stage42c7m/regulondb_input/NetworkRegulatorGene.tsv",
+    "annotations": "/N/u/xta1/BigRed200/stage42c7m/runs/9110885/ltee_complex_annotations_eggnog/variant_index_complex_annotations.csv",
+    "forecast_rows": "/N/u/xta1/BigRed200/stage42c7m/runs/9110885/input_bundle/forecast_rows.csv"
+  },
+  "protein_counts": {
+    "rel606_fasta_ids": 4209,
+    "k12_fasta_ids": 4300,
+    "rel606_gff_proteins": 4209,
+    "k12_gff_proteins": 4300,
+    "reciprocal_best_hit_pairs": 3773
+  },
+  "regulator_gene_edge_counts": {
+    "rows": 308,
+    "mapping_status": {
+      "target_only_mapped": 234,
+      "neither_mapped": 74
+    },
+    "edges_with_regulator_mutation": 0,
+    "edges_with_target_mutation": 186,
+    "edges_with_both_endpoint_mutations": 0
+  },
+  "forecast_row_coverage": {
+    "rows": 21258,
+    "rows_by_role": {
+      "no_mapped_network_gene_hit": 20285,
+      "at_least_one_mapped_network_gene_hit": 973,
+      "target_gene_hit": 973
+    },
+    "unique_variants_by_role": {
+      "at_least_one_mapped_network_gene_hit": 517,
+      "target_gene_hit": 517
+    }
+  },
+  "limitations": [
+    "RBH can miss one-to-many orthologs and can confuse paralogs.",
+    "No TF binding-site coordinate lift-over or cis-site overlap was performed.",
+    "RegulonDB edges remain K-12-derived; orthology transfer does not experimentally validate REL606 regulation.",
+    "Variant coverage uses locus tags from the LTEE annotation bundle."
+  ],
+  "outputs": [
+    "reciprocal_best_hits.csv",
+    "regulator_gene_edges_rel606.csv",
+    "report.json"
+  ]
+}
