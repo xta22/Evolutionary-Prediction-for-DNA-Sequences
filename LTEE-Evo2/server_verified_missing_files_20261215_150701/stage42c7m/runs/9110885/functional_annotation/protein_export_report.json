@@ -1,0 +1,13 @@
+{
+  "status": "REL606_PROTEIN_FASTA_EXPORTED",
+  "reference_record": "REL606.6",
+  "reference_length": 4629812,
+  "reference_sha256": "d068425134e474e93110e8a1817b0627b737799aba48c7fd14f3e7b90e504c59",
+  "n_proteins": 4216,
+  "fasta": "/N/u/xta1/BigRed200/stage42c7m/runs/9110885/functional_annotation/REL606_proteins.faa",
+  "fasta_sha256": "8b189c633e83dcd9c9568fc713f71db508a635472554c2a561935efe928595df",
+  "locus_map": "/N/u/xta1/BigRed200/stage42c7m/runs/9110885/functional_annotation/REL606_locus_map.csv",
+  "locus_map_sha256": "89ff3c9da5704d5d036ba9d13dc9f0975a9a297b957d62ed6865b670abfe3e16",
+  "fasta_id_rule": "one unique GenBank locus_tag per translated CDS",
+  "note": "Use the protein FASTA as eggNOG-mapper input and retain the locus map for joining annotations."
+}

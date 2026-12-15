@@ -1,0 +1,33 @@
+{
+  "status": "COMPLEX_VARIANT_ANNOTATIONS_CREATED",
+  "reference_record": "REL606.6",
+  "reference_length": 4629812,
+  "reference_sha256": "d068425134e474e93110e8a1817b0627b737799aba48c7fd14f3e7b90e504c59",
+  "function_map": "/N/u/xta1/BigRed200/stage42c7m/runs/9110885/functional_annotation/function_map.tsv",
+  "function_map_sha256": "50f84df7c4ae6548623f53a9e335fba5c66b58970c8964aa00c99786f41dde00",
+  "upstream_window_bp": 300,
+  "files": [
+    {
+      "input": "/N/u/xta1/BigRed200/stage42c7m/runs/9110885/input_bundle/variant_index.csv",
+      "output": "/N/u/xta1/BigRed200/stage42c7m/runs/9110885/ltee_complex_annotations_eggnog/variant_index_complex_annotations.csv",
+      "rows": 11515,
+      "input_sha256": "efd8ffcf2a3021698d742c0a30cc191aa7edf85ddb30ad5c84307a4e2fe6ab8d",
+      "output_sha256": "9fb149d46ca14b1798d449f4e22265a657b19c0e90dc5f2c7fe0ac0a81de9a76"
+    }
+  ],
+  "annotation_fields": [
+    "coordinate/ref-alt",
+    "sequence_context",
+    "mutation_class",
+    "feature overlaps",
+    "predicted coding consequence and codon/amino-acid change",
+    "gene/product/function/evidence provenance",
+    "nearest CDS and strand-aware upstream distance"
+  ],
+  "limitations": [
+    "Only single nucleotide substitutions are supported; indels and structural variants are rejected.",
+    "Predicted molecular consequence is not an experimentally established fitness effect.",
+    "GenBank qualifiers are preserved as evidence metadata; function-map annotations remain source-labeled.",
+    "The script does not read or use simulator truth_RESTRICTED files."
+  ]
+}

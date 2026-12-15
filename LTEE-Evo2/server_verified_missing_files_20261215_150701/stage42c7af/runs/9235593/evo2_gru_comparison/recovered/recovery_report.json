@@ -1,0 +1,26 @@
+{
+  "status": "C7AG_RESULTS_RECOVERED_FROM_HELDOUT_PREDICTIONS",
+  "n_prediction_rows": 14700,
+  "scenarios": [
+    "context",
+    "epistasis",
+    "heterogeneous",
+    "neutral",
+    "recombination",
+    "regime_shift",
+    "selection_only"
+  ],
+  "models_present": [
+    "evo2_history_logistic",
+    "history_logistic",
+    "per_site_gru",
+    "persistence",
+    "site_attention_gru"
+  ],
+  "aggregation": "Mean folds within population, then populations within each seed; bootstrap resamples test seeds.",
+  "note": "Recovered without rerunning training. Calibration selections were written incompletely because the original CSV writer used only the first row's columns.",
+  "outputs": [
+    "summary_by_scenario.csv",
+    "paired_deltas_by_scenario.csv"
+  ]
+}

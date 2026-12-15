@@ -1,0 +1,10 @@
+comparison,metric,mean_paired_population_delta,population_cluster_bootstrap_95pct_ci,n_population_clusters,negative_favors_left
+history_gru_minus_persistence,frequency_mae,0.060788516675654235,"[0.024992898032636532, 0.10297663737138098]",12,True
+history_gru_minus_persistence,target_clone_brier,0.047611662914375213,"[0.03099384403062228, 0.06423731187243202]",12,True
+history_gru_minus_persistence,target_clone_log_loss,0.03143870345053737,"[-0.0751452327763607, 0.10484776253071428]",12,True
+history_nt_gru_minus_history_gru,frequency_mae,0.004296929797677815,"[-0.0043998643000778, 0.014928425305722163]",12,True
+history_nt_gru_minus_history_gru,target_clone_brier,0.0038621579935133495,"[-0.003630885303090398, 0.012402275863134577]",12,True
+history_nt_gru_minus_history_gru,target_clone_log_loss,-0.0006556770705663933,"[-0.025365738964723907, 0.02651596483501768]",12,True
+history_nt_gru_minus_persistence,frequency_mae,0.06508544647333205,"[0.02389996107429099, 0.1098000334796139]",12,True
+history_nt_gru_minus_persistence,target_clone_brier,0.05147382090788855,"[0.032719585752605355, 0.06967495662731249]",12,True
+history_nt_gru_minus_persistence,target_clone_log_loss,0.030783026379970973,"[-0.09249927277735132, 0.11580676661012067]",12,True

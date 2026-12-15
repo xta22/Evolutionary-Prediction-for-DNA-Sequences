@@ -1,0 +1,20 @@
+{
+  "status": "EXPLORATORY_TEMPORAL_GRU_LOPO",
+  "sequence_encoder": "Frozen existing Nucleotide Transformer alternate-minus-reference vector",
+  "temporal_encoder": "GRU over SNP frequency, clone sample count, generation, and generation gap",
+  "prediction_head": "MLP outputs target allele frequency; fractional BCE training; persistence blend selected on calibration rows",
+  "dependency_features": false,
+  "validation": "Nested leave-one-population-out; train/calibration on other populations, score held-out confirmation rows",
+  "n_populations": 12,
+  "n_forecast_rows": 25355,
+  "n_confirmation_rows": 15251,
+  "n_confirmation_folds": 31,
+  "device": "cuda",
+  "epochs": 60,
+  "outputs": [
+    "heldout_predictions.csv",
+    "outer_model_selections.csv",
+    "overall_model_metrics.csv",
+    "paired_population_deltas.csv"
+  ]
+}

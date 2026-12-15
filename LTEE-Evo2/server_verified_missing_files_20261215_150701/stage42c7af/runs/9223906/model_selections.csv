@@ -1,0 +1,15 @@
+scenario,model,selected_persistence_blend,calibration_macro_log_loss,n_train_folds,n_calibration_folds,n_test_folds,device
+neutral,per_site_gru,0.75,0.36373851405722757,630,210,420,cuda
+neutral,joint_genome_temporal,0.25,0.48614769606363206,630,210,420,cuda
+heterogeneous,per_site_gru,0.5,0.3156670549440951,630,210,420,cuda
+heterogeneous,joint_genome_temporal,0.25,0.4469597939934049,630,210,420,cuda
+context,per_site_gru,0.75,0.3501888533433279,630,210,420,cuda
+context,joint_genome_temporal,0.25,0.4777673656032199,630,210,420,cuda
+regime_shift,per_site_gru,0.75,0.5874587980764254,630,210,420,cuda
+regime_shift,joint_genome_temporal,0.25,0.6653276125590006,630,210,420,cuda
+recombination,per_site_gru,0.5,0.35110196577651165,630,210,420,cuda
+recombination,joint_genome_temporal,0.25,0.48046145793937506,630,210,420,cuda
+selection_only,per_site_gru,0.75,0.3296311433826174,630,210,420,cuda
+selection_only,joint_genome_temporal,0.25,0.46928807454449795,630,210,420,cuda
+epistasis,per_site_gru,0.75,0.3033157346504075,630,210,420,cuda
+epistasis,joint_genome_temporal,0.25,0.43335904862199504,630,210,420,cuda
