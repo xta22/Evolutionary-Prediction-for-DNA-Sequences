@@ -1,0 +1,197 @@
+Host: x1002c0s4b0n0
+Experiment: C7M
+Projection dimension: 256
+Projection seed: 20261119
+Input: /N/u/xta1/BigRed200/stage42c7m/runs/9110885
+Output: /N/u/xta1/BigRed200/stage42c7m/runs/projection_expanded_9528102/C7M_dim256_seed20261119
+Python: /N/u/xta1/BigRed200/envs/evo2/bin/python
+{
+  "status": "EXPLORATORY_FROZEN_EVO2_NESTED_POPULATION_LOPO",
+  "outer_validation": "Hold out each population's confirmation folds; fit and calibrate on other populations only.",
+  "evo2": {
+    "model": "evo2_7b",
+    "layer": "blocks.28.mlp.l3",
+    "embedding": "alternate-window minus reference-window mean-pooled embedding",
+    "random_projection_dimension": 256,
+    "random_projection_seed": 20261119,
+    "ridge_penalty_grid": [
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "blend_grid": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ]
+  },
+  "calibration_criterion": "population-macro target-clone log loss",
+  "n_population_clusters": 12,
+  "n_forecast_rows": 21258,
+  "n_unique_variants": 11515,
+  "n_confirmation_population_time_folds": 24,
+  "projection_note": "Random projection is label-independent; all feature standardization is fit on outer training rows only.",
+  "input_sha256": {
+    "forecast_rows": "84211c9091c95505808b1a9ec80437e0cdba3bb8a89bc49015b060b2aaf32955",
+    "variant_index": "efd8ffcf2a3021698d742c0a30cc191aa7edf85ddb30ad5c84307a4e2fe6ab8d",
+    "embedding_matrix": "24ff4d9fe03640f2bc5dec3df622211096e2ed7bdb4c73bd65d66250761ad089"
+  },
+  "overall_metrics": [
+    {
+      "model": "persistence",
+      "metric": "frequency_mae",
+      "mean_over_heldout_populations": 0.13987460818338432,
+      "population_cluster_bootstrap_95pct_ci": "[0.08730164316821272, 0.19569075201196343]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "persistence",
+      "metric": "target_clone_brier",
+      "mean_over_heldout_populations": 0.11009231239628531,
+      "population_cluster_bootstrap_95pct_ci": "[0.07094380503629026, 0.15063130356493704]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "persistence",
+      "metric": "target_clone_log_loss",
+      "mean_over_heldout_populations": 0.4276276879822029,
+      "population_cluster_bootstrap_95pct_ci": "[0.24046310167564813, 0.686544937012097]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "history_only",
+      "metric": "frequency_mae",
+      "mean_over_heldout_populations": 0.15199968672948508,
+      "population_cluster_bootstrap_95pct_ci": "[0.10352207865806683, 0.20220060119756242]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "history_only",
+      "metric": "target_clone_brier",
+      "mean_over_heldout_populations": 0.1102068517441649,
+      "population_cluster_bootstrap_95pct_ci": "[0.06580005333230034, 0.15719194871690492]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "history_only",
+      "metric": "target_clone_log_loss",
+      "mean_over_heldout_populations": 0.35136290099299144,
+      "population_cluster_bootstrap_95pct_ci": "[0.21052900830562107, 0.5082151131538383]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "evo2_context",
+      "metric": "frequency_mae",
+      "mean_over_heldout_populations": 0.2323813987913381,
+      "population_cluster_bootstrap_95pct_ci": "[0.18594304900675893, 0.2796593790344073]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "evo2_context",
+      "metric": "target_clone_brier",
+      "mean_over_heldout_populations": 0.1298616011742821,
+      "population_cluster_bootstrap_95pct_ci": "[0.09155877735645701, 0.1686901063369671]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "evo2_context",
+      "metric": "target_clone_log_loss",
+      "mean_over_heldout_populations": 0.4062529063900278,
+      "population_cluster_bootstrap_95pct_ci": "[0.3116296410011306, 0.49965273579549846]",
+      "n_heldout_population_clusters": 12
+    }
+  ],
+  "paired_deltas": [
+    {
+      "comparison": "history_only_minus_persistence",
+      "metric": "frequency_mae",
+      "delta_definition": "negative favors the left model",
+      "mean_paired_population_delta": 0.01212507854610076,
+      "population_cluster_bootstrap_95pct_ci": "[-0.011331951323054349, 0.04322960264749646]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "comparison": "evo2_context_minus_persistence",
+      "metric": "frequency_mae",
+      "delta_definition": "negative favors the left model",
+      "mean_paired_population_delta": 0.09250679060795376,
+      "population_cluster_bootstrap_95pct_ci": "[0.07362889341241181, 0.11141818169914312]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "comparison": "evo2_context_minus_history_only",
+      "metric": "frequency_mae",
+      "delta_definition": "negative favors the left model",
+      "mean_paired_population_delta": 0.080381712061853,
+      "population_cluster_bootstrap_95pct_ci": "[0.04198177850442478, 0.11517222328957961]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "comparison": "history_only_minus_persistence",
+      "metric": "target_clone_brier",
+      "delta_definition": "negative favors the left model",
+      "mean_paired_population_delta": 0.00011453934787962877,
+      "population_cluster_bootstrap_95pct_ci": "[-0.01067212002636927, 0.012004000457304279]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "comparison": "evo2_context_minus_persistence",
+      "metric": "target_clone_brier",
+      "delta_definition": "negative favors the left model",
+      "mean_paired_population_delta": 0.019769288777996816,
+      "population_cluster_bootstrap_95pct_ci": "[0.012043246161804208, 0.026880421301466326]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "comparison": "evo2_context_minus_history_only",
+      "metric": "target_clone_brier",
+      "delta_definition": "negative favors the left model",
+      "mean_paired_population_delta": 0.019654749430117188,
+      "population_cluster_bootstrap_95pct_ci": "[0.007225559372401639, 0.03348546776105819]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "comparison": "history_only_minus_persistence",
+      "metric": "target_clone_log_loss",
+      "delta_definition": "negative favors the left model",
+      "mean_paired_population_delta": -0.07626478698921148,
+      "population_cluster_bootstrap_95pct_ci": "[-0.2697023237426451, 0.06919802866790256]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "comparison": "evo2_context_minus_persistence",
+      "metric": "target_clone_log_loss",
+      "delta_definition": "negative favors the left model",
+      "mean_paired_population_delta": -0.02137478159217504,
+      "population_cluster_bootstrap_95pct_ci": "[-0.2226912528642362, 0.09539394711056033]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "comparison": "evo2_context_minus_history_only",
+      "metric": "target_clone_log_loss",
+      "delta_definition": "negative favors the left model",
+      "mean_paired_population_delta": 0.05489000539703643,
+      "population_cluster_bootstrap_95pct_ci": "[-0.02878661100187217, 0.12129678285365003]",
+      "n_heldout_population_clusters": 12
+    }
+  ],
+  "outputs": [
+    "outer_population_metrics.csv",
+    "outer_fold_metrics.csv",
+    "outer_model_selections.csv",
+    "paired_model_deltas.csv",
+    "overall_model_metrics.csv",
+    "report.json"
+  ],
+  "limitations": [
+    "Only 12 LTEE population clusters are available; intervals will be uncertain.",
+    "Candidate alleles are cutoff-observed SNPs only; novel later mutations, indels, and structural variants are excluded.",
+    "Evo2 sees only the REL606 focal-variant context, not other mutations in the sampled clone population.",
+    "The supervised head is a low-dimensional ridge model; Evo2 is frozen and not fine-tuned.",
+    "Earlier C7I-C7L results have been inspected, so this is internal development evidence, not a blind locked test."
+  ]
+}
+Completed: /N/u/xta1/BigRed200/stage42c7m/runs/projection_expanded_9528102/C7M_dim256_seed20261119

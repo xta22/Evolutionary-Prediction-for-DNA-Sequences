@@ -1,0 +1,10 @@
+comparison,metric,delta_definition,mean_paired_population_delta,population_cluster_bootstrap_95pct_ci,n_heldout_population_clusters
+history_only_minus_persistence,frequency_mae,negative favors the left model,0.01212507854610076,"[-0.011331951323054349, 0.04322960264749646]",12
+evo2_context_minus_persistence,frequency_mae,negative favors the left model,0.09179237050780224,"[0.07255055433079201, 0.11088699072799107]",12
+evo2_context_minus_history_only,frequency_mae,negative favors the left model,0.07966729196170148,"[0.040763262822980165, 0.11481708179337406]",12
+history_only_minus_persistence,target_clone_brier,negative favors the left model,0.00011453934787962877,"[-0.01067212002636927, 0.012004000457304279]",12
+evo2_context_minus_persistence,target_clone_brier,negative favors the left model,0.017522103696927426,"[0.010675395673308823, 0.02385660164459298]",12
+evo2_context_minus_history_only,target_clone_brier,negative favors the left model,0.017407564349047798,"[0.0020269869612819925, 0.03330433292706237]",12
+history_only_minus_persistence,target_clone_log_loss,negative favors the left model,-0.07626478698921148,"[-0.2697023237426451, 0.06919802866790256]",12
+evo2_context_minus_persistence,target_clone_log_loss,negative favors the left model,-0.025949839290014192,"[-0.22545969564136326, 0.08910076396138646]",12
+evo2_context_minus_history_only,target_clone_log_loss,negative favors the left model,0.05031494769919728,"[-0.03428660472102572, 0.11948875438902558]",12

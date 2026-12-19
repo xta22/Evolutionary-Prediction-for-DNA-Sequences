@@ -1,0 +1,347 @@
+{
+  "status": "EXPLORATORY_MATCHED_REGULARIZATION_NESTED_LOPO",
+  "question": "Does adding Evo2 features improve on history when both use the same calibrated regularization procedure?",
+  "outer_validation": "Nested leave-one-population-out; train/calibration rows from other populations; score held-out confirmation rows only.",
+  "models": {
+    "persistence": "predict cutoff SNP frequency unchanged",
+    "history_ols": "existing weighted history map with near-zero slope stabilization",
+    "history_ridge": "train-standardized weighted Ridge on cutoff frequency and historical trend; alpha and persistence blend selected on calibration",
+    "history_ridge_joint_alpha": "same history Ridge with alpha fixed to the joint model's selected alpha; blend selected on calibration",
+    "joint_ridge": "train-standardized weighted Ridge on history plus frozen Evo2 projected features; alpha and persistence blend selected on calibration"
+  },
+  "regularization": {
+    "ridge_alpha_grid": [
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "blend_grid": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "feature_scaling": "weighted mean and standard deviation estimated from training rows only, separately per outer fold",
+    "intercept_penalized": false,
+    "training_weights": "equal total weight per population, then equal weight per fold within population, then equal weight per candidate site-allele within fold",
+    "fit_objective": "weighted squared error for target frequency q",
+    "calibration_objective": "population-macro target-clone log loss"
+  },
+  "evo2": {
+    "model": "evo2_7b",
+    "layer": "blocks.28.mlp.l3",
+    "embedding": "frozen alternate-minus-reference local-window embedding delta",
+    "projection_dimension": 64,
+    "projection_seed": 20261118,
+    "inference_rerun": false
+  },
+  "n_population_clusters": 12,
+  "n_forecast_rows": 21258,
+  "n_unique_variants": 11515,
+  "n_confirmation_folds": 24,
+  "input_sha256": {
+    "forecast_rows": "84211c9091c95505808b1a9ec80437e0cdba3bb8a89bc49015b060b2aaf32955",
+    "variant_index": "efd8ffcf2a3021698d742c0a30cc191aa7edf85ddb30ad5c84307a4e2fe6ab8d",
+    "embedding_matrix": "24ff4d9fe03640f2bc5dec3df622211096e2ed7bdb4c73bd65d66250761ad089"
+  },
+  "overall_metrics": [
+    {
+      "model": "persistence",
+      "metric": "frequency_mae",
+      "mean_over_heldout_populations": 0.13987460818338432,
+      "population_cluster_bootstrap_95pct_ci": "[0.08758863984829653, 0.1961459039183494]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "persistence",
+      "metric": "target_clone_brier",
+      "mean_over_heldout_populations": 0.11009231239628531,
+      "population_cluster_bootstrap_95pct_ci": "[0.07101723398479083, 0.15149944032794918]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "persistence",
+      "metric": "target_clone_log_loss",
+      "mean_over_heldout_populations": 0.4276276879822029,
+      "population_cluster_bootstrap_95pct_ci": "[0.2397057834694963, 0.6837674962803894]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "history_ols",
+      "metric": "frequency_mae",
+      "mean_over_heldout_populations": 0.15199968672948508,
+      "population_cluster_bootstrap_95pct_ci": "[0.10318989756838558, 0.20384757954375754]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "history_ols",
+      "metric": "target_clone_brier",
+      "mean_over_heldout_populations": 0.1102068517441649,
+      "population_cluster_bootstrap_95pct_ci": "[0.06534047940523219, 0.15739688031091767]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "history_ols",
+      "metric": "target_clone_log_loss",
+      "mean_over_heldout_populations": 0.35136290099299144,
+      "population_cluster_bootstrap_95pct_ci": "[0.208374888709041, 0.5073954652484339]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "history_ridge",
+      "metric": "frequency_mae",
+      "mean_over_heldout_populations": 0.18372958368072034,
+      "population_cluster_bootstrap_95pct_ci": "[0.13604850493729934, 0.23427628369079515]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "history_ridge",
+      "metric": "target_clone_brier",
+      "mean_over_heldout_populations": 0.11444408762968977,
+      "population_cluster_bootstrap_95pct_ci": "[0.07503270663180717, 0.1556723576637805]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "history_ridge",
+      "metric": "target_clone_log_loss",
+      "mean_over_heldout_populations": 0.3840994107216682,
+      "population_cluster_bootstrap_95pct_ci": "[0.26243248641394074, 0.5184519459744349]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "history_ridge_joint_alpha",
+      "metric": "frequency_mae",
+      "mean_over_heldout_populations": 0.21647452263986802,
+      "population_cluster_bootstrap_95pct_ci": "[0.16659501217849995, 0.2645826321641642]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "history_ridge_joint_alpha",
+      "metric": "target_clone_brier",
+      "mean_over_heldout_populations": 0.11990321373773821,
+      "population_cluster_bootstrap_95pct_ci": "[0.08390270487665101, 0.15717633490782298]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "history_ridge_joint_alpha",
+      "metric": "target_clone_log_loss",
+      "mean_over_heldout_populations": 0.3854045839562184,
+      "population_cluster_bootstrap_95pct_ci": "[0.29586076959063706, 0.47645502817522006]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "joint_ridge",
+      "metric": "frequency_mae",
+      "mean_over_heldout_populations": 0.2169817053494394,
+      "population_cluster_bootstrap_95pct_ci": "[0.16981585979731958, 0.26314108419866145]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "joint_ridge",
+      "metric": "target_clone_brier",
+      "mean_over_heldout_populations": 0.12144859835586336,
+      "population_cluster_bootstrap_95pct_ci": "[0.08532582290986974, 0.15947316362343544]",
+      "n_heldout_population_clusters": 12
+    },
+    {
+      "model": "joint_ridge",
+      "metric": "target_clone_log_loss",
+      "mean_over_heldout_populations": 0.39765410129746687,
+      "population_cluster_bootstrap_95pct_ci": "[0.3040400674720724, 0.4911293959165834]",
+      "n_heldout_population_clusters": 12
+    }
+  ],
+  "paired_deltas": [
+    {
+      "comparison": "joint_ridge_minus_history_ols",
+      "metric": "frequency_mae",
+      "mean_paired_population_delta": 0.06498201861995433,
+      "population_cluster_bootstrap_95pct_ci": "[0.019157606931700707, 0.10261450073414248]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    },
+    {
+      "comparison": "joint_ridge_minus_history_ridge",
+      "metric": "frequency_mae",
+      "mean_paired_population_delta": 0.03325212166871905,
+      "population_cluster_bootstrap_95pct_ci": "[0.009402567560829909, 0.05982357451942538]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    },
+    {
+      "comparison": "joint_ridge_minus_history_ridge_joint_alpha",
+      "metric": "frequency_mae",
+      "mean_paired_population_delta": 0.0005071827095713589,
+      "population_cluster_bootstrap_95pct_ci": "[-0.004247172547638611, 0.005863872647771266]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    },
+    {
+      "comparison": "history_ridge_minus_history_ols",
+      "metric": "frequency_mae",
+      "mean_paired_population_delta": 0.031729896951235285,
+      "population_cluster_bootstrap_95pct_ci": "[-0.008685039745882635, 0.06972410273529386]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    },
+    {
+      "comparison": "history_ridge_joint_alpha_minus_history_ridge",
+      "metric": "frequency_mae",
+      "mean_paired_population_delta": 0.032744938959147686,
+      "population_cluster_bootstrap_95pct_ci": "[0.007673798670823943, 0.060844319409067676]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    },
+    {
+      "comparison": "joint_ridge_minus_persistence",
+      "metric": "frequency_mae",
+      "mean_paired_population_delta": 0.07710709716605509,
+      "population_cluster_bootstrap_95pct_ci": "[0.05553033996246487, 0.09814434843462848]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    },
+    {
+      "comparison": "history_ols_minus_persistence",
+      "metric": "frequency_mae",
+      "mean_paired_population_delta": 0.01212507854610076,
+      "population_cluster_bootstrap_95pct_ci": "[-0.011329856622451133, 0.04271466763517695]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    },
+    {
+      "comparison": "joint_ridge_minus_history_ols",
+      "metric": "target_clone_brier",
+      "mean_paired_population_delta": 0.011241746611698437,
+      "population_cluster_bootstrap_95pct_ci": "[-0.0005235787908146999, 0.02318528273624405]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    },
+    {
+      "comparison": "joint_ridge_minus_history_ridge",
+      "metric": "target_clone_brier",
+      "mean_paired_population_delta": 0.007004510726173577,
+      "population_cluster_bootstrap_95pct_ci": "[-0.0008641112307966962, 0.016845738206526316]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    },
+    {
+      "comparison": "joint_ridge_minus_history_ridge_joint_alpha",
+      "metric": "target_clone_brier",
+      "mean_paired_population_delta": 0.0015453846181251432,
+      "population_cluster_bootstrap_95pct_ci": "[-0.00021840853355420726, 0.0035446483896549724]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    },
+    {
+      "comparison": "history_ridge_minus_history_ols",
+      "metric": "target_clone_brier",
+      "mean_paired_population_delta": 0.004237235885524861,
+      "population_cluster_bootstrap_95pct_ci": "[-0.0040249462588416, 0.013062130087700047]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    },
+    {
+      "comparison": "history_ridge_joint_alpha_minus_history_ridge",
+      "metric": "target_clone_brier",
+      "mean_paired_population_delta": 0.005459126108048434,
+      "population_cluster_bootstrap_95pct_ci": "[-0.0018681681731046635, 0.014645742024456903]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    },
+    {
+      "comparison": "joint_ridge_minus_persistence",
+      "metric": "target_clone_brier",
+      "mean_paired_population_delta": 0.011356285959578069,
+      "population_cluster_bootstrap_95pct_ci": "[0.003042597458635129, 0.02015841947974757]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    },
+    {
+      "comparison": "history_ols_minus_persistence",
+      "metric": "target_clone_brier",
+      "mean_paired_population_delta": 0.00011453934787962877,
+      "population_cluster_bootstrap_95pct_ci": "[-0.010853742376305875, 0.0121865487556187]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    },
+    {
+      "comparison": "joint_ridge_minus_history_ols",
+      "metric": "target_clone_log_loss",
+      "mean_paired_population_delta": 0.04629120030447548,
+      "population_cluster_bootstrap_95pct_ci": "[-0.04446147799079537, 0.11423589415491951]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    },
+    {
+      "comparison": "joint_ridge_minus_history_ridge",
+      "metric": "target_clone_log_loss",
+      "mean_paired_population_delta": 0.013554690575798695,
+      "population_cluster_bootstrap_95pct_ci": "[-0.06399609202743305, 0.07323411950895649]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    },
+    {
+      "comparison": "joint_ridge_minus_history_ridge_joint_alpha",
+      "metric": "target_clone_log_loss",
+      "mean_paired_population_delta": 0.012249517341248408,
+      "population_cluster_bootstrap_95pct_ci": "[-0.0037142270616127315, 0.03930221237273816]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    },
+    {
+      "comparison": "history_ridge_minus_history_ols",
+      "metric": "target_clone_log_loss",
+      "mean_paired_population_delta": 0.032736509728676776,
+      "population_cluster_bootstrap_95pct_ci": "[-0.002635277554057354, 0.07136668617162208]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    },
+    {
+      "comparison": "history_ridge_joint_alpha_minus_history_ridge",
+      "metric": "target_clone_log_loss",
+      "mean_paired_population_delta": 0.0013051732345502841,
+      "population_cluster_bootstrap_95pct_ci": "[-0.07159923824916146, 0.05700542496701355]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    },
+    {
+      "comparison": "joint_ridge_minus_persistence",
+      "metric": "target_clone_log_loss",
+      "mean_paired_population_delta": -0.029973586684736014,
+      "population_cluster_bootstrap_95pct_ci": "[-0.24074716494342455, 0.10123043984650011]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    },
+    {
+      "comparison": "history_ols_minus_persistence",
+      "metric": "target_clone_log_loss",
+      "mean_paired_population_delta": -0.07626478698921148,
+      "population_cluster_bootstrap_95pct_ci": "[-0.27074562647505934, 0.06900605691076221]",
+      "n_heldout_population_clusters": 12,
+      "negative_favors_left": true
+    }
+  ],
+  "metric_definitions": {
+    "frequency_mae": "Within each held-out fold, mean |prediction-q| across candidate site-alleles; then equal-weight folds within population and populations overall.",
+    "target_clone_brier": "q*(1-prediction)^2+(1-q)*prediction^2, the expected binary Brier score over target clones.",
+    "target_clone_log_loss": "-q*ln(clip(prediction,1e-6,1-1e-6))-(1-q)*ln(1-clip(prediction,1e-6,1-1e-6)); expected binary cross-entropy over target clones.",
+    "paired_delta": "left-model metric minus right-model metric; negative favors the left model."
+  },
+  "limitations": [
+    "Only cutoff-observed SNP alternate alleles are scored; this is not whole-sequence likelihood or sequence generation.",
+    "Only 12 population clusters are available; bootstrap resamples populations.",
+    "This is a development diagnostic because prior confirmation results were inspected.",
+    "Matching regularization controls address one implementation/model-comparison concern, not every possible cause of performance differences."
+  ],
+  "outputs": [
+    "outer_population_metrics.csv",
+    "outer_fold_metrics.csv",
+    "outer_model_selections.csv",
+    "paired_deltas.csv",
+    "overall_model_metrics.csv",
+    "heldout_predictions.csv",
+    "report.json"
+  ]
+}
