@@ -1,0 +1,322 @@
+{
+  "PMID:8144652": {
+    "status": "filtered",
+    "hash": "13bd0c4e0b0b"
+  },
+  "PMID:9237673": {
+    "status": "filtered",
+    "hash": "e92baf9ce8ac"
+  },
+  "PMID:17334369": {
+    "status": "filtered",
+    "hash": "147cafb44012"
+  },
+  "PMID:11294392": {
+    "status": "filtered",
+    "hash": "776c7b5ce546"
+  },
+  "PMID:16185858": {
+    "status": "rejected_no_abstract",
+    "hash": ""
+  },
+  "PMID:12730206": {
+    "status": "filtered",
+    "hash": "f9deb435107d"
+  },
+  "PMID:24769397": {
+    "status": "filtered",
+    "hash": "d725ddd57315"
+  },
+  "PMID:42188312": {
+    "status": "filtered",
+    "hash": "4137dd8743e3"
+  },
+  "PMID:21628888": {
+    "status": "filtered",
+    "hash": "f22063e8e4f1"
+  },
+  "PMID:21436237": {
+    "status": "filtered",
+    "hash": "19543fa6bb24"
+  },
+  "PMID:28796164": {
+    "status": "filtered",
+    "hash": "59a32145b0f1"
+  },
+  "PMID:30543095": {
+    "status": "filtered",
+    "hash": "405ba1913ec4"
+  },
+  "PMID:30215508": {
+    "status": "filtered",
+    "hash": "3fb7e4f0df1b"
+  },
+  "PMID:28976746": {
+    "status": "filtered",
+    "hash": "390511fd24c7"
+  },
+  "PMID:18534886": {
+    "status": "filtered",
+    "hash": "e5f928d84c09"
+  },
+  "PMID:20826825": {
+    "status": "filtered",
+    "hash": "f2590c44c77e"
+  },
+  "PMID:7521878": {
+    "status": "filtered",
+    "hash": "914ecf3353b7"
+  },
+  "PMID:37241779": {
+    "status": "filtered",
+    "hash": "731c94d1f813"
+  },
+  "PMID:11405655": {
+    "status": "filtered",
+    "hash": "1a70e553c6b0"
+  },
+  "PMID:26046354": {
+    "status": "filtered",
+    "hash": "40c35c1d8f66"
+  },
+  "PMID:29700341": {
+    "status": "filtered",
+    "hash": "a14310b0f7e2"
+  },
+  "PMID:32525659": {
+    "status": "filtered",
+    "hash": "23c9e2547623"
+  },
+  "PMID:6190806": {
+    "status": "raw",
+    "hash": "07ae2fa618ca"
+  },
+  "PMID:7749850": {
+    "status": "filtered",
+    "hash": "7f5dce7ac003"
+  },
+  "PMID:11297523": {
+    "status": "filtered",
+    "hash": "575a89ffbd55"
+  },
+  "PMID:28362077": {
+    "status": "filtered",
+    "hash": "ccf218754151"
+  },
+  "PMID:19026722": {
+    "status": "filtered",
+    "hash": "675822e7a273"
+  },
+  "PMID:19458105": {
+    "status": "filtered",
+    "hash": "a93035f5eb25"
+  },
+  "PMID:9488677": {
+    "status": "filtered",
+    "hash": "b3a07c8e710d"
+  },
+  "PMID:18250165": {
+    "status": "filtered",
+    "hash": "f0531a205e2d"
+  },
+  "PMID:19267474": {
+    "status": "filtered",
+    "hash": "940408a10014"
+  },
+  "PMID:9861697": {
+    "status": "filtered",
+    "hash": "2db1eba4bb53"
+  },
+  "PMID:2619923": {
+    "status": "filtered",
+    "hash": "37baf3d72ad2"
+  },
+  "PMID:7487990": {
+    "status": "filtered",
+    "hash": "8f50394c5d82"
+  },
+  "PMID:26158802": {
+    "status": "filtered",
+    "hash": "d7e46c628459"
+  },
+  "PMID:9455921": {
+    "status": "filtered",
+    "hash": "945d8d0bad6f"
+  },
+  "PMID:12889478": {
+    "status": "filtered",
+    "hash": "f1c0da7afa8e"
+  },
+  "PMID:11971864": {
+    "status": "filtered",
+    "hash": "9503536cfc5d"
+  },
+  "PMID:20580724": {
+    "status": "filtered",
+    "hash": "305786f75767"
+  },
+  "PMID:11152460": {
+    "status": "filtered",
+    "hash": "feb1c18f17ae"
+  },
+  "PMID:10534121": {
+    "status": "filtered",
+    "hash": "03ab38e41a8b"
+  },
+  "PMID:8298278": {
+    "status": "filtered",
+    "hash": "fbd696faad86"
+  },
+  "PMID:10400330": {
+    "status": "filtered",
+    "hash": "5242134bcd0c"
+  },
+  "PMID:10821837": {
+    "status": "filtered",
+    "hash": "c5d497c534f9"
+  },
+  "PMID:17268079": {
+    "status": "filtered",
+    "hash": "64387a588bba"
+  },
+  "PMID:12057664": {
+    "status": "filtered",
+    "hash": "4533699f5823"
+  },
+  "PMID:2350501": {
+    "status": "raw",
+    "hash": "706729095a75"
+  },
+  "PMID:8069634": {
+    "status": "filtered",
+    "hash": "739512553c84"
+  },
+  "PMID:12191509": {
+    "status": "filtered",
+    "hash": "3b19b6e782de"
+  },
+  "PMID:10050759": {
+    "status": "filtered",
+    "hash": "c6a5cef8c3fe"
+  },
+  "PMID:2241907": {
+    "status": "filtered",
+    "hash": "70be44c2b443"
+  },
+  "PMID:1402677": {
+    "status": "filtered",
+    "hash": "585adc72f9c9"
+  },
+  "PMID:17583578": {
+    "status": "filtered",
+    "hash": "061a7066f913"
+  },
+  "PMID:3814128": {
+    "status": "filtered",
+    "hash": "628414810e4c"
+  },
+  "PMID:16142819": {
+    "status": "filtered",
+    "hash": "2a5953e3bc9c"
+  },
+  "PMID:27296808": {
+    "status": "filtered",
+    "hash": "0c7f57eaf056"
+  },
+  "PMID:33387733": {
+    "status": "filtered",
+    "hash": "a03e7a6aee0f"
+  },
+  "PMID:10888360": {
+    "status": "filtered",
+    "hash": "c9576d519f5a"
+  },
+  "PMID:22782926": {
+    "status": "filtered",
+    "hash": "f2b02f7c0fce"
+  },
+  "PMID:18656853": {
+    "status": "filtered",
+    "hash": "06b53475ee9a"
+  },
+  "PMID:15149672": {
+    "status": "filtered",
+    "hash": "376d2cc5a8ec"
+  },
+  "PMID:18613175": {
+    "status": "filtered",
+    "hash": "2f545b81486b"
+  },
+  "PMID:10817571": {
+    "status": "filtered",
+    "hash": "b905fddc7175"
+  },
+  "PMID:27427828": {
+    "status": "filtered",
+    "hash": "0a018511342d"
+  },
+  "PMID:30025865": {
+    "status": "filtered",
+    "hash": "51f14c727719"
+  },
+  "PMID:26411873": {
+    "status": "filtered",
+    "hash": "21c77f1a721b"
+  },
+  "PMID:15596301": {
+    "status": "filtered",
+    "hash": "ebf75ddf690f"
+  },
+  "PMID:26213980": {
+    "status": "filtered",
+    "hash": "a7316e057379"
+  },
+  "PMID:26096963": {
+    "status": "filtered",
+    "hash": "4504cd5af6c5"
+  },
+  "PMID:28800497": {
+    "status": "filtered",
+    "hash": "cf1820db7d01"
+  },
+  "PMID:16283686": {
+    "status": "filtered",
+    "hash": "8def15bd8b15"
+  },
+  "PMID:31160622": {
+    "status": "filtered",
+    "hash": "12989863913c"
+  },
+  "PMID:34626406": {
+    "status": "filtered",
+    "hash": "177b20b42d3e"
+  },
+  "PMID:2050106": {
+    "status": "filtered",
+    "hash": "74913c8ef287"
+  },
+  "PMID:27980000": {
+    "status": "filtered",
+    "hash": "816521d500a8"
+  },
+  "PMID:28629128": {
+    "status": "filtered",
+    "hash": "a02b58e164fa"
+  },
+  "PMID:33142561": {
+    "status": "filtered",
+    "hash": "6650a21887eb"
+  },
+  "PMID:10428480": {
+    "status": "filtered",
+    "hash": "a00c3dcd6a1e"
+  },
+  "PMID:25580689": {
+    "status": "filtered",
+    "hash": "ddc562fba494"
+  },
+  "PMID:36753338": {
+    "status": "filtered",
+    "hash": "db3848b471d5"
+  }
+}
